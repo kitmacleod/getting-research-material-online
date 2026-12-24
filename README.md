@@ -10,7 +10,9 @@ Each page is a `.qmd` file. Edit it on GitHub and commit to `main`, and the site
 
 ## Counting visits
 
-`visits.js` counts visits with [GoatCounter](https://www.goatcounter.com). Set `CODE` at the top of that file to the site's GoatCounter code. While it is empty, nothing is counted. The code is not a secret, but never put the account's password in this repository.
+`visits.js` counts visits with [GoatCounter](https://www.goatcounter.com). The site's code, `getting-research-material-online`, is set at the top of that file. To stop counting, empty it and remove the note in the footer in `_quarto.yml`. The code is not a secret, but never put the account's password in this repository.
+
+The figures are at [getting-research-material-online.goatcounter.com](https://getting-research-material-online.goatcounter.com), after signing in.
 
 To leave out your own visits, open the site once in each browser you use with `#toggle-goatcounter` at the end of the address.
 

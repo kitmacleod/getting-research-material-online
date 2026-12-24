@@ -44,7 +44,7 @@ website:
           - href: words.qmd
             text: Words explained
   page-footer:
-    left: "Prices and limits checked in December 2026."
+    left: "Prices and limits checked in December 2026. Visits are counted with [GoatCounter](https://www.goatcounter.com/help/privacy), without cookies."
     right: "[Suggest a change](https://github.com/kitmacleod/getting-research-material-online/issues)"
 
 format:
