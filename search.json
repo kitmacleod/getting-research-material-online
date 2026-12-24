@@ -120,91 +120,118 @@
     ]
   },
   {
-    "objectID": "checks.html",
-    "href": "checks.html",
-    "title": "Check it before you publish",
+    "objectID": "compare.html",
+    "href": "compare.html",
+    "title": "Claude, Copilot, ChatGPT or GitHub?",
     "section": "",
-    "text": "The numbers match. Compare several values on the page with your original data, including the largest, the smallest and a missing one.\nThe words are yours. AI can add facts, references and quotations that look right but are not.\nIt says what it is. Include who made it, the date, where the data came from and what it should not be used for.",
+    "text": "To show colleagues something soon, share it from the AI tool you already use. For something public that you want to last, grow or be cited, use Quarto on GitHub Pages. Your AI tool can still write it.",
     "crumbs": [
-      "Get it online",
-      "Check it"
+      "Claude, Copilot, ChatGPT or GitHub?"
     ]
   },
   {
-    "objectID": "checks.html#is-it-right",
-    "href": "checks.html#is-it-right",
-    "title": "Check it before you publish",
+    "objectID": "compare.html#which-one-should-i-use",
+    "href": "compare.html#which-one-should-i-use",
+    "title": "Claude, Copilot, ChatGPT or GitHub?",
+    "section": "Which one should I use?",
+    "text": "Which one should I use?\n\n\n\nWhat you want\nUse\n\n\n\n\nShow a draft or a chart to a few colleagues\nClaude, Copilot or ChatGPT, whichever they can open\n\n\nKeep it inside an organisation that uses Microsoft 365\nCopilot and SharePoint\n\n\nMake a small tool with sign-in or saved answers\nClaude, Copilot or ChatGPT, after the checks for an app\n\n\nPublish one interactive page quickly\nClaude or ChatGPT, if your organisation allows public links\n\n\nPublish a guide, a project site or results that people will return to\nQuarto on GitHub Pages\n\n\nPublish charts that come straight from your Python or R code\nQuarto on GitHub Pages",
+    "crumbs": [
+      "Claude, Copilot, ChatGPT or GitHub?"
+    ]
+  },
+  {
+    "objectID": "compare.html#how-they-compare",
+    "href": "compare.html#how-they-compare",
+    "title": "Claude, Copilot, ChatGPT or GitHub?",
+    "section": "How they compare",
+    "text": "How they compare\n\n\n\nFeature\nClaude\nMicrosoft 365 Copilot\nChatGPT\nQuarto on GitHub Pages\n\n\n\n\nWhat you make\nAn artifact: a page, document, slides or sheet\nA Copilot Page, a web page in SharePoint or a small app\nA Site: a website or small app\nA website with as many pages as you need\n\n\nWho can open it\nPeople you choose, or anyone with the link\nMainly your organisation. Guests must sign in to a SharePoint site.\nPeople you choose, or anyone\nAnyone\n\n\nWhat may stop you\nPublic links start switched off on most Team and Enterprise plans\nCopilot Pages do not open for guests from a link\nPublic sites start switched off on Enterprise plans\nSome organisations have rules about using GitHub\n\n\nCost\nFree for documents, slides and sheets. A paid plan for new web pages.\nA Copilot licence to create with Copilot. Apps also use paid credits.\nA paid plan. Charges for heavy use start in February 2027.\nFree\n\n\nWeb address\nA claude.ai link\nYour organisation’s SharePoint address\nA ChatGPT address, or your own domain where available\nA github.io address, or your own domain\n\n\nRoom for data\n23 MB for a page made in Claude Code\n10 MB for an HTML file\n10 GB database for each site\n1 GB for the site\n\n\nData from other websites\nNot on a page shared by public link\nBlocked in SharePoint web pages\nYes\nYes, if the data is public and its host allows it\n\n\nSign-in and saved answers\nYes\nYes, in an app\nYes\nNo\n\n\n\nThese products change every few months. We checked this table in December 2026 against each company’s own documentation. Your organisation may have switched some features off.",
+    "crumbs": [
+      "Claude, Copilot, ChatGPT or GitHub?"
+    ]
+  },
+  {
+    "objectID": "compare.html#what-github-pages-and-quarto-add",
+    "href": "compare.html#what-github-pages-and-quarto-add",
+    "title": "Claude, Copilot, ChatGPT or GitHub?",
+    "section": "What GitHub Pages and Quarto add",
+    "text": "What GitHub Pages and Quarto add\n\nYou keep the files. They are ordinary text and web files. You can move them to another host, or work on them with a different AI tool.\nIt does not depend on an AI subscription. The site stays up if you change tools or your plan ends.\nIt can come straight from your analysis. Quarto runs your Python, R or Julia code and puts the results on the page. When the data changes, you run it again.\nEvery change is recorded. You can see what changed, when and by whom, and go back. Colleagues can suggest corrections.\nIt works as a proper site. You get many pages, one menu and a search box, and search engines can list it.\nOther people can reuse it. They can see how it was made and copy it, which suits open research.",
+    "crumbs": [
+      "Claude, Copilot, ChatGPT or GitHub?"
+    ]
+  },
+  {
+    "objectID": "compare.html#what-it-costs-you",
+    "href": "compare.html#what-it-costs-you",
+    "title": "Claude, Copilot, ChatGPT or GitHub?",
+    "section": "What it costs you",
+    "text": "What it costs you\n\nMore setting up. Your first site means a GitHub account, some new words and a few settings. The AI tools share a page with a button.\nIt is public. For anything private, use SharePoint, or an AI tool that your organisation has approved for that data.\nIt cannot save anything. Sign-in and forms need an app with a server.",
+    "crumbs": [
+      "Claude, Copilot, ChatGPT or GitHub?"
+    ]
+  },
+  {
+    "objectID": "compare.html#use-both",
+    "href": "compare.html#use-both",
+    "title": "Claude, Copilot, ChatGPT or GitHub?",
+    "section": "Use both",
+    "text": "Use both\n\nMake a first version in Claude, Copilot or ChatGPT, and share it with a few colleagues.\nWhen it is worth keeping, ask for the page as an HTML file, or for the text as a Quarto page.\nCheck it, then publish it on GitHub Pages.\n\nWhichever you choose, ask one of your readers to open the link on their work computer before you send it to everyone. Some workplaces block AI websites, including pages that other people have shared from them.",
+    "crumbs": [
+      "Claude, Copilot, ChatGPT or GitHub?"
+    ]
+  },
+  {
+    "objectID": "app.html",
+    "href": "app.html",
+    "title": "3. An app with a server",
     "section": "",
-    "text": "The numbers match. Compare several values on the page with your original data, including the largest, the smallest and a missing one.\nThe words are yours. AI can add facts, references and quotations that look right but are not.\nIt says what it is. Include who made it, the date, where the data came from and what it should not be used for.",
+    "text": "Check that you really need this. A server costs more effort than a page, because someone has to keep it running and secure. Many apps work as an interactive page instead.",
     "crumbs": [
-      "Get it online",
-      "Check it"
+      "What are you trying to do?",
+      "3. An app with a server"
     ]
   },
   {
-    "objectID": "checks.html#is-it-safe-to-make-public",
-    "href": "checks.html#is-it-safe-to-make-public",
-    "title": "Check it before you publish",
-    "section": "Is it safe to make public?",
-    "text": "Is it safe to make public?\n\nYou are allowed to share all of it. Remember that people can download the whole data file, not only the part on screen.\nThere is nothing private in it. Look for names, email addresses, exact locations and file paths.\nThere are no passwords or keys. Ask your assistant to search every file for them.\nThe history is clean too. Deleting a file on GitHub does not remove it from earlier versions. If something private is in there, start a new repository.",
+    "objectID": "app.html#do-you-need-one",
+    "href": "app.html#do-you-need-one",
+    "title": "3. An app with a server",
+    "section": "Do you need one?",
+    "text": "Do you need one?\nYou do if your page has to:\n\ncheck who someone is, or show different people different things\nkeep data private\nuse a secret key, for example to call a paid AI service\nsave what people type or upload\ndo calculations that are too big for the visitor’s own computer\n\nA password box written into an ordinary web page does not protect anything. The content has already reached the visitor’s browser.",
     "crumbs": [
-      "Get it online",
-      "Check it"
+      "What are you trying to do?",
+      "3. An app with a server"
     ]
   },
   {
-    "objectID": "checks.html#does-it-work-for-other-people",
-    "href": "checks.html#does-it-work-for-other-people",
-    "title": "Check it before you publish",
-    "section": "Does it work for other people?",
-    "text": "Does it work for other people?\n\nIt works on a phone, and in a different browser.\nIt is accessible. Do the ten-minute check.\nSomeone else can use it. Watch a colleague try it, and say nothing.\nIt has a licence, so that people know what they may do with it. Choose a License helps with code, and Creative Commons with text and data.\n\n\nIf you publish a password or key by mistake, cancel it straight away with whoever issued it. Deleting the file is not enough. If it was personal data, tell your data protection team.",
+    "objectID": "app.html#where-to-run-it",
+    "href": "app.html#where-to-run-it",
+    "title": "3. An app with a server",
+    "section": "Where to run it",
+    "text": "Where to run it\n\n\n\nWhat you need\nWhere to start\n\n\n\n\nPrivate or sensitive data\nYour organisation’s own hosting. Talk to IT before you build.\n\n\nA small tool for colleagues\nThe AI tool you already use may be enough. Compare them.\n\n\nSign-in on an otherwise simple site\nCloudflare Workers with Access\n\n\nA form, a hidden key or a small database\nCloudflare Workers, with some code that runs on the server\n\n\nA Python or R app, such as Streamlit or Shiny\nThis comparison of hosts. It was written for geospatial apps, but applies to others.",
     "crumbs": [
-      "Get it online",
-      "Check it"
+      "What are you trying to do?",
+      "3. An app with a server"
     ]
   },
   {
-    "objectID": "ai.html",
-    "href": "ai.html",
-    "title": "Make it with AI",
-    "section": "",
-    "text": "Say who it is for and what they should be able to do. Leave the technical choices to the assistant, but set the limits: public files only, no server, and accessible to everyone.",
+    "objectID": "app.html#before-you-build",
+    "href": "app.html#before-you-build",
+    "title": "3. An app with a server",
+    "section": "Before you build",
+    "text": "Before you build\n\nWho will look after it? Name someone to fix it and keep it up to date.\nWho pays, and what happens at the free limit? Some hosts pause the app. Others send a bill, so set a spending limit.\nWho will check that it is secure? Ask a software engineer to look before you collect any information from people. AI-written code can have security faults that you will not see by using it.\nWhen will you review or close it?",
     "crumbs": [
-      "Get it online",
-      "Make it with AI"
+      "What are you trying to do?",
+      "3. An app with a server"
     ]
   },
   {
-    "objectID": "ai.html#which-kind-of-assistant",
-    "href": "ai.html#which-kind-of-assistant",
-    "title": "Make it with AI",
-    "section": "Which kind of assistant?",
-    "text": "Which kind of assistant?\n\nA chat assistant gives you files to download. You put them on GitHub yourself. This is enough for one page.\nA coding agent, such as Claude Code or Codex, works in a folder on your computer or on GitHub. It can make many files, test them and publish them for you. Use one for a site with several pages, or one you will keep changing.\n\nBefore you give an assistant unpublished or sensitive data, check that your organisation allows it. Made-up data with the same columns is often enough to build the page.",
+    "objectID": "app.html#outgrowing-github-pages",
+    "href": "app.html#outgrowing-github-pages",
+    "title": "3. An app with a server",
+    "section": "Outgrowing GitHub Pages",
+    "text": "Outgrowing GitHub Pages\nYou may never need to move. These are the usual reasons:\n\n\n\nLimit on GitHub Pages\nWhat to do\n\n\n\n\n1 GB for the whole site, and 100 MB for one file\nKeep the site there and move the data to separate storage\n\n\nAbout 100 GB of downloads a month\nMove the site to Cloudflare Workers, where requests for files are free and unlimited\n\n\nNo sign-in, forms or saved data\nCloudflare Workers, or your organisation’s hosting\n\n\nNo control over HTTP headers, which some advanced browser tools need\nCloudflare Workers\n\n\nNot for online businesses or payments\nA commercial host\n\n\n\n\nCloudflare Pages or Cloudflare Workers?\nCloudflare Pages still works, and many guides recommend it. For new sites, Cloudflare now recommends Workers. It can publish straight from your GitHub repository, so moving a simple site is usually a small job. The free plan allows 20,000 files, up to 25 MB each.\nYour web address will change unless you use your own domain name. If you expect to move, set one up before you share the site widely.",
     "crumbs": [
-      "Get it online",
-      "Make it with AI"
-    ]
-  },
-  {
-    "objectID": "ai.html#prompts-to-copy",
-    "href": "ai.html#prompts-to-copy",
-    "title": "Make it with AI",
-    "section": "Prompts to copy",
-    "text": "Prompts to copy\nReplace the words in capitals.\n\nA simple page\nMake a web page from the attached text and images.\nIt is for WHO, and after reading it they should know WHAT.\n\n- Make one HTML file called index.html, with no server.\n- Use my words. Do not add facts, numbers or references.\n- Make it work on phones, and meet WCAG 2.2 level AA for accessibility.\n- Include the author, the date and how to get in touch.\n\nAsk me about anything that is unclear before you start.\n\n\nAn interactive page\nMake a web page that lets people explore the attached data.\nIt is for WHO. The one thing they need to do is WHAT.\n\n- Use only files that GitHub Pages can host, with no server.\n- Explain what each column means to you, so I can correct mistakes.\n- Do not fill in or remove missing values without telling me.\n- Do not rely on colour alone. Offer the data as a table or a download.\n- Make it work with a keyboard and on phones, and meet WCAG 2.2 level AA.\n\nWhen it works, give me five values shown on the page and the matching rows\nin the data, so I can check them.\n\n\nPublish it\nPublish this folder as a public website on GitHub Pages.\n\n- Use relative links, because the address will end in the repository name.\n- Before you upload anything, list every file that will become public. Point out any passwords, keys, personal data or unpublished results, and wait for my answer.\n- Add a README that says what this is, who made it and how it may be used.\n- Give every page its own clear title and one-sentence description, so people can find it in a search.\n- When it is live, open the address and check that every page, image and data file loads.\n\n\nChange it later\nChange WHAT on this site. Keep everything else the same.\nShow me the change before you publish it, and list the files you edited.",
-    "crumbs": [
-      "Get it online",
-      "Make it with AI"
-    ]
-  },
-  {
-    "objectID": "ai.html#working-well-together",
-    "href": "ai.html#working-well-together",
-    "title": "Make it with AI",
-    "section": "Working well together",
-    "text": "Working well together\n\nChange one thing at a time. It is easier to see what went wrong.\nDescribe what you see, not the cause. For example, “the map is blank on my phone”. Paste in any error message.\nAsk for a plain explanation of anything you will have to look after.\nStart again if it goes round in circles. A new chat with a clearer request is often quicker.\n\nBuilding with AI covers this in more depth.",
-    "crumbs": [
-      "Get it online",
-      "Make it with AI"
+      "What are you trying to do?",
+      "3. An app with a server"
     ]
   },
   {
@@ -274,58 +301,91 @@
     ]
   },
   {
-    "objectID": "app.html",
-    "href": "app.html",
-    "title": "3. An app with a server",
+    "objectID": "ai.html",
+    "href": "ai.html",
+    "title": "Make it with AI",
     "section": "",
-    "text": "Check that you really need this. A server costs more effort than a page, because someone has to keep it running and secure. Many apps work as an interactive page instead.",
+    "text": "Say who it is for and what they should be able to do. Leave the technical choices to the assistant, but set the limits: public files only, no server, and accessible to everyone.",
     "crumbs": [
-      "What are you trying to do?",
-      "3. An app with a server"
+      "Get it online",
+      "Make it with AI"
     ]
   },
   {
-    "objectID": "app.html#do-you-need-one",
-    "href": "app.html#do-you-need-one",
-    "title": "3. An app with a server",
-    "section": "Do you need one?",
-    "text": "Do you need one?\nYou do if your page has to:\n\ncheck who someone is, or show different people different things\nkeep data private\nuse a secret key, for example to call a paid AI service\nsave what people type or upload\ndo calculations that are too big for the visitor’s own computer\n\nA password box written into an ordinary web page does not protect anything. The content has already reached the visitor’s browser.",
+    "objectID": "ai.html#which-kind-of-assistant",
+    "href": "ai.html#which-kind-of-assistant",
+    "title": "Make it with AI",
+    "section": "Which kind of assistant?",
+    "text": "Which kind of assistant?\n\nA chat assistant gives you files to download. You put them on GitHub yourself. This is enough for one page.\nA coding agent, such as Claude Code or Codex, works in a folder on your computer or on GitHub. It can make many files, test them and publish them for you. Use one for a site with several pages, or one you will keep changing.\n\nBefore you give an assistant unpublished or sensitive data, check that your organisation allows it. Made-up data with the same columns is often enough to build the page.",
     "crumbs": [
-      "What are you trying to do?",
-      "3. An app with a server"
+      "Get it online",
+      "Make it with AI"
     ]
   },
   {
-    "objectID": "app.html#where-to-run-it",
-    "href": "app.html#where-to-run-it",
-    "title": "3. An app with a server",
-    "section": "Where to run it",
-    "text": "Where to run it\n\n\n\nWhat you need\nWhere to start\n\n\n\n\nPrivate or sensitive data\nYour organisation’s own hosting. Talk to IT before you build.\n\n\nSign-in on an otherwise simple site\nCloudflare Workers with Access\n\n\nA form, a hidden key or a small database\nCloudflare Workers, with some code that runs on the server\n\n\nA Python or R app, such as Streamlit or Shiny\nThis comparison of hosts. It was written for geospatial apps, but applies to others.",
+    "objectID": "ai.html#prompts-to-copy",
+    "href": "ai.html#prompts-to-copy",
+    "title": "Make it with AI",
+    "section": "Prompts to copy",
+    "text": "Prompts to copy\nReplace the words in capitals.\n\nA simple page\nMake a web page from the attached text and images.\nIt is for WHO, and after reading it they should know WHAT.\n\n- Make one HTML file called index.html, with no server.\n- Use my words. Do not add facts, numbers or references.\n- Make it work on phones, and meet WCAG 2.2 level AA for accessibility.\n- Include the author, the date and how to get in touch.\n\nAsk me about anything that is unclear before you start.\n\n\nAn interactive page\nMake a web page that lets people explore the attached data.\nIt is for WHO. The one thing they need to do is WHAT.\n\n- Use only files that GitHub Pages can host, with no server.\n- Explain what each column means to you, so I can correct mistakes.\n- Do not fill in or remove missing values without telling me.\n- Do not rely on colour alone. Offer the data as a table or a download.\n- Make it work with a keyboard and on phones, and meet WCAG 2.2 level AA.\n\nWhen it works, give me five values shown on the page and the matching rows\nin the data, so I can check them.\n\n\nPublish it\nPublish this folder as a public website on GitHub Pages.\n\n- Use relative links, because the address will end in the repository name.\n- Before you upload anything, list every file that will become public. Point out any passwords, keys, personal data or unpublished results, and wait for my answer.\n- Add a README that says what this is, who made it and how it may be used.\n- Give every page its own clear title and one-sentence description, so people can find it in a search.\n- When it is live, open the address and check that every page, image and data file loads.\n\n\nChange it later\nChange WHAT on this site. Keep everything else the same.\nShow me the change before you publish it, and list the files you edited.",
     "crumbs": [
-      "What are you trying to do?",
-      "3. An app with a server"
+      "Get it online",
+      "Make it with AI"
     ]
   },
   {
-    "objectID": "app.html#before-you-build",
-    "href": "app.html#before-you-build",
-    "title": "3. An app with a server",
-    "section": "Before you build",
-    "text": "Before you build\n\nWho will look after it? Name someone to fix it and keep it up to date.\nWho pays, and what happens at the free limit? Some hosts pause the app. Others send a bill, so set a spending limit.\nWho will check that it is secure? Ask a software engineer to look before you collect any information from people. AI-written code can have security faults that you will not see by using it.\nWhen will you review or close it?",
+    "objectID": "ai.html#working-well-together",
+    "href": "ai.html#working-well-together",
+    "title": "Make it with AI",
+    "section": "Working well together",
+    "text": "Working well together\n\nChange one thing at a time. It is easier to see what went wrong.\nDescribe what you see, not the cause. For example, “the map is blank on my phone”. Paste in any error message.\nAsk for a plain explanation of anything you will have to look after.\nStart again if it goes round in circles. A new chat with a clearer request is often quicker.\n\nBuilding with AI covers this in more depth.",
     "crumbs": [
-      "What are you trying to do?",
-      "3. An app with a server"
+      "Get it online",
+      "Make it with AI"
     ]
   },
   {
-    "objectID": "app.html#outgrowing-github-pages",
-    "href": "app.html#outgrowing-github-pages",
-    "title": "3. An app with a server",
-    "section": "Outgrowing GitHub Pages",
-    "text": "Outgrowing GitHub Pages\nYou may never need to move. These are the usual reasons:\n\n\n\nLimit on GitHub Pages\nWhat to do\n\n\n\n\n1 GB for the whole site, and 100 MB for one file\nKeep the site there and move the data to separate storage\n\n\nAbout 100 GB of downloads a month\nMove the site to Cloudflare Workers, where requests for files are free and unlimited\n\n\nNo sign-in, forms or saved data\nCloudflare Workers, or your organisation’s hosting\n\n\nNo control over HTTP headers, which some advanced browser tools need\nCloudflare Workers\n\n\nNot for online businesses or payments\nA commercial host\n\n\n\n\nCloudflare Pages or Cloudflare Workers?\nCloudflare Pages still works, and many guides recommend it. For new sites, Cloudflare now recommends Workers. It can publish straight from your GitHub repository, so moving a simple site is usually a small job. The free plan allows 20,000 files, up to 25 MB each.\nYour web address will change unless you use your own domain name. If you expect to move, set one up before you share the site widely.",
+    "objectID": "checks.html",
+    "href": "checks.html",
+    "title": "Check it before you publish",
+    "section": "",
+    "text": "The numbers match. Compare several values on the page with your original data, including the largest, the smallest and a missing one.\nThe words are yours. AI can add facts, references and quotations that look right but are not.\nIt says what it is. Include who made it, the date, where the data came from and what it should not be used for.",
     "crumbs": [
-      "What are you trying to do?",
-      "3. An app with a server"
+      "Get it online",
+      "Check it"
+    ]
+  },
+  {
+    "objectID": "checks.html#is-it-right",
+    "href": "checks.html#is-it-right",
+    "title": "Check it before you publish",
+    "section": "",
+    "text": "The numbers match. Compare several values on the page with your original data, including the largest, the smallest and a missing one.\nThe words are yours. AI can add facts, references and quotations that look right but are not.\nIt says what it is. Include who made it, the date, where the data came from and what it should not be used for.",
+    "crumbs": [
+      "Get it online",
+      "Check it"
+    ]
+  },
+  {
+    "objectID": "checks.html#is-it-safe-to-make-public",
+    "href": "checks.html#is-it-safe-to-make-public",
+    "title": "Check it before you publish",
+    "section": "Is it safe to make public?",
+    "text": "Is it safe to make public?\n\nYou are allowed to share all of it. Remember that people can download the whole data file, not only the part on screen.\nThere is nothing private in it. Look for names, email addresses, exact locations and file paths.\nThere are no passwords or keys. Ask your assistant to search every file for them.\nThe history is clean too. Deleting a file on GitHub does not remove it from earlier versions. If something private is in there, start a new repository.",
+    "crumbs": [
+      "Get it online",
+      "Check it"
+    ]
+  },
+  {
+    "objectID": "checks.html#does-it-work-for-other-people",
+    "href": "checks.html#does-it-work-for-other-people",
+    "title": "Check it before you publish",
+    "section": "Does it work for other people?",
+    "text": "Does it work for other people?\n\nIt works on a phone, and in a different browser.\nIt is accessible. Do the ten-minute check.\nSomeone else can use it. Watch a colleague try it, and say nothing.\nIt has a licence, so that people know what they may do with it. Choose a License helps with code, and Creative Commons with text and data.\n\n\nIf you publish a password or key by mistake, cancel it straight away with whoever issued it. Deleting the file is not enough. If it was personal data, tell your data protection team.",
+    "crumbs": [
+      "Get it online",
+      "Check it"
     ]
   },
   {
@@ -333,7 +393,7 @@
     "href": "index.html",
     "title": "Helping get your words and data online",
     "section": "",
-    "text": "Will people mainly read it?Text, images and ready-made charts\n    Yes\n    1. A simple websiteFree. The easiest place to start.\n  \n  \n    Will people explore it, with no need to log in?Filters, maps, sliders and searchable data\n    Yes\n    2. An interactive pageUsually free. The work happens in the visitor’s browser.\n  \n  \n    Does it need logins, private data or saved input?Something has to run behind the page\n    3. An app with a serverMore to set up, pay for and look after.\n  \n\nThen follow the same four steps: make it with AI, check it, publish it and count visits.",
+    "text": "Will people mainly read it?Text, images and ready-made charts\n    Yes\n    1. A simple websiteFree. The easiest place to start.\n  \n  \n    Will people explore it, with no need to log in?Filters, maps, sliders and searchable data\n    Yes\n    2. An interactive pageUsually free. The work happens in the visitor’s browser.\n  \n  \n    Does it need logins, private data or saved input?Something has to run behind the page\n    3. An app with a serverMore to set up, pay for and look after.\n  \n\nAlready use Claude, Copilot or ChatGPT? They can share pages too, and sometimes that is all you need. See how they compare with GitHub Pages.\nTo make your own site, follow the same four steps: make it with AI, check it, publish it and count visits.",
     "crumbs": [
       "Start here"
     ]
@@ -343,7 +403,7 @@
     "href": "index.html#what-are-you-trying-to-do",
     "title": "Helping get your words and data online",
     "section": "",
-    "text": "Will people mainly read it?Text, images and ready-made charts\n    Yes\n    1. A simple websiteFree. The easiest place to start.\n  \n  \n    Will people explore it, with no need to log in?Filters, maps, sliders and searchable data\n    Yes\n    2. An interactive pageUsually free. The work happens in the visitor’s browser.\n  \n  \n    Does it need logins, private data or saved input?Something has to run behind the page\n    3. An app with a serverMore to set up, pay for and look after.\n  \n\nThen follow the same four steps: make it with AI, check it, publish it and count visits.",
+    "text": "Will people mainly read it?Text, images and ready-made charts\n    Yes\n    1. A simple websiteFree. The easiest place to start.\n  \n  \n    Will people explore it, with no need to log in?Filters, maps, sliders and searchable data\n    Yes\n    2. An interactive pageUsually free. The work happens in the visitor’s browser.\n  \n  \n    Does it need logins, private data or saved input?Something has to run behind the page\n    3. An app with a serverMore to set up, pay for and look after.\n  \n\nAlready use Claude, Copilot or ChatGPT? They can share pages too, and sometimes that is all you need. See how they compare with GitHub Pages.\nTo make your own site, follow the same four steps: make it with AI, check it, publish it and count visits.",
     "crumbs": [
       "Start here"
     ]
@@ -363,7 +423,7 @@
     "href": "index.html#go-straight-to",
     "title": "Helping get your words and data online",
     "section": "Go straight to",
-    "text": "Go straight to\n\nPrompts to copy\nSteps for putting a page on GitHub\nComparing Quarto, Jekyll and Astro\nWorking with a large dataset\nHelping people find your site\nWhat to do if you outgrow GitHub Pages",
+    "text": "Go straight to\n\nClaude, Copilot, ChatGPT or GitHub?\nPrompts to copy\nSteps for putting a page on GitHub\nComparing Quarto, Jekyll and Astro\nWorking with a large dataset\nHelping people find your site\nWhat to do if you outgrow GitHub Pages",
     "crumbs": [
       "Start here"
     ]
