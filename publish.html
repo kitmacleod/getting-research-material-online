@@ -8,7 +8,7 @@
 
 <meta name="description" content="Turn a folder of files into a public web address. You can do it all in your browser.">
 
-<title>Publish it on GitHub Pages – Getting research material online</title>
+<title>How to publish a website on GitHub Pages – Getting research material online</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -84,18 +84,19 @@ ul.task-list li input[type="checkbox"] {
 
 
 <link rel="stylesheet" href="assets/fonts.css">
-<meta property="og:title" content="Publish it on GitHub Pages – Getting research material online">
+<meta property="og:title" content="How to publish a website on GitHub Pages">
 <meta property="og:description" content="Turn a folder of files into a public web address. You can do it all in your browser.">
 <meta property="og:image" content="https://kitmacleod.github.io/getting-research-material-online/assets/preview.png">
 <meta property="og:site_name" content="Getting research material online">
-<meta property="og:image:alt" content="Put your text and data online. A guide for researchers who are not web developers.">
+<meta property="og:image:alt" content="Helping get your words and data online. A guide for researchers who are not web developers.">
 <meta property="og:image:height" content="630">
 <meta property="og:image:width" content="1200">
-<meta name="twitter:title" content="Publish it on GitHub Pages – Getting research material online">
+<meta name="twitter:title" content="How to publish a website on GitHub Pages">
 <meta name="twitter:description" content="Turn a folder of files into a public web address. You can do it all in your browser.">
 <meta name="twitter:image" content="https://kitmacleod.github.io/getting-research-material-online/assets/preview.png">
-<meta name="twitter:image:alt" content="Put your text and data online. A guide for researchers who are not web developers.">
+<meta name="twitter:image:alt" content="Helping get your words and data online. A guide for researchers who are not web developers.">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://kitmacleod.github.io/getting-research-material-online/publish.html">
 </head>
 
 <body class="nav-sidebar docked quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
@@ -324,7 +325,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
- <span class="menu-text" id="quarto-sidebar-section-1-label">What are you making?</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+ <span class="menu-text" id="quarto-sidebar-section-1-label">What are you trying to do?</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
       <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
@@ -404,6 +405,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#how-it-works" id="toc-how-it-works" class="nav-link active" data-scroll-target="#how-it-works">How it works</a></li>
   <li><a href="#publish-from-your-browser" id="toc-publish-from-your-browser" class="nav-link" data-scroll-target="#publish-from-your-browser">Publish from your browser</a></li>
   <li><a href="#when-it-is-live" id="toc-when-it-is-live" class="nav-link" data-scroll-target="#when-it-is-live">When it is live</a></li>
+  <li><a href="#help-people-find-it" id="toc-help-people-find-it" class="nav-link" data-scroll-target="#help-people-find-it">Help people find it</a></li>
   <li><a href="#if-it-does-not-work" id="toc-if-it-does-not-work" class="nav-link" data-scroll-target="#if-it-does-not-work">If it does not work</a></li>
   <li><a href="#can-it-be-private" id="toc-can-it-be-private" class="nav-link" data-scroll-target="#can-it-be-private">Can it be private?</a></li>
   <li><a href="#if-you-do-not-want-to-use-github" id="toc-if-you-do-not-want-to-use-github" class="nav-link" data-scroll-target="#if-you-do-not-want-to-use-github">If you do not want to use GitHub</a></li>
@@ -470,6 +472,18 @@ ul.task-list li input[type="checkbox"] {
 <li><a href="./visitors.html">Add a visitor count</a> before you tell people. It cannot count earlier visits.</li>
 <li>Paste the link into a message to yourself and look at the preview. If there is no title or picture, ask your assistant to add “Open Graph” information to the page.</li>
 </ul>
+</section>
+<section id="help-people-find-it" class="level2">
+<h2 data-anchor-id="help-people-find-it">Help people find it</h2>
+<p>Links matter most. Search engines <a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide">find most new sites through links from other pages</a>, so link to yours from your staff profile, project page and related sites. It can take weeks to appear.</p>
+<p>Then do these four things:</p>
+<ol type="1">
+<li><strong>Give each page its own clear title and one-sentence description.</strong> Use the words your readers would search for. These often appear in search results.</li>
+<li><strong>Put the main points in text.</strong> Search engines may miss what is only in an image, or only appears after someone uses a control.</li>
+<li><strong>In Quarto, add two settings.</strong> Set <code>site-url</code> to your web address, which also makes a list of your pages, called a sitemap. Set <code>canonical-url: true</code>, which gives each page one official address.</li>
+<li><strong>Tell Google about it, if search matters to you.</strong> Add your site to <a href="https://search.google.com/search-console/about">Search Console</a>, which is free, and give it the address of your sitemap. It also shows what people searched for.</li>
+</ol>
+<p>You can skip keyword tags, because <a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide">Google ignores them</a>. You can also skip <code>robots.txt</code>. It <a href="https://developers.google.com/search/docs/crawling-indexing/robots/create-robots-txt">only works at the root of a web address</a>, and most GitHub Pages sites sit in a folder below that.</p>
 </section>
 <section id="if-it-does-not-work" class="level2">
 <h2 data-anchor-id="if-it-does-not-work">If it does not work</h2>

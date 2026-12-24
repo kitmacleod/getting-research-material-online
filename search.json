@@ -16,7 +16,7 @@
     "section": "",
     "text": "One page? Ask AI for a single HTML file. Several pages? Use Quarto. Both work on GitHub Pages, and both are free.",
     "crumbs": [
-      "What are you making?",
+      "What are you trying to do?",
       "1. A simple website"
     ]
   },
@@ -27,7 +27,7 @@
     "section": "One page",
     "text": "One page\nGive an AI assistant your text, images and data, and ask for one HTML file. This prompt is a starting point. Open the file in your browser to see it, then publish it.\nA single page is enough for a project summary, a set of results or one chart with an explanation.",
     "crumbs": [
-      "What are you making?",
+      "What are you trying to do?",
       "1. A simple website"
     ]
   },
@@ -38,7 +38,7 @@
     "section": "Several pages",
     "text": "Several pages\nCopying a menu and a design onto every page soon becomes tedious. A site builder does it for you. You write each page as plain text, and it produces matching web pages with a menu and search.\nYou write in Markdown, which looks like this:\n## Results\n\nRainfall was **12% higher** than average. See the [full table](results.csv).\n\n![Bar chart. Rainfall was above average in nine of twelve months.](rain.png)",
     "crumbs": [
-      "What are you making?",
+      "What are you trying to do?",
       "1. A simple website"
     ]
   },
@@ -49,7 +49,7 @@
     "section": "Choose a tool",
     "text": "Choose a tool\n\n\n\nTool\nChoose it for\nPluses\nMinuses\n\n\n\n\nPlain HTML\nOne page\nNothing to install. AI assistants write it well.\nHard to keep many pages matching\n\n\nQuarto\nReports, notebooks, guides and slides\nRuns Python, R and Julia, so charts come straight from your analysis. Publishes with one command.\nYou install it. An unusual design takes more work.\n\n\nJekyll\nA blog, or a few text pages\nBuilt into GitHub Pages, so there is nothing to install\nOnly some plugins work. It does not run notebooks.\n\n\nAstro\nA site with its own design, or many interactive parts\nFull control of the design. Pages stay light.\nMore to learn and maintain, even with AI doing most of the coding\n\n\n\nIf your group already uses another tool, such as Hugo or MkDocs, GitHub Pages can publish that too.",
     "crumbs": [
-      "What are you making?",
+      "What are you trying to do?",
       "1. A simple website"
     ]
   },
@@ -60,7 +60,7 @@
     "section": "Start a Quarto site",
     "text": "Start a Quarto site\n\nInstall Quarto.\nAsk a coding agent to turn your documents or notebooks into a Quarto website. Or run quarto create project website my-site yourself.\nRun quarto preview to see it on your computer.\nPut the folder in a public GitHub repository, then run quarto publish gh-pages.\n\nGitHub can then rebuild the site each time you change a page. The feature is called GitHub Actions, and an agent can set it up.\nThis guide is a Quarto site. You can look at its files and copy the setup.",
     "crumbs": [
-      "What are you making?",
+      "What are you trying to do?",
       "1. A simple website"
     ]
   },
@@ -71,7 +71,7 @@
     "section": "",
     "text": "Start by asking how big the data is. With a few megabytes, an interactive page is almost as easy as a simple one. With a large dataset, most of the work goes into storing it and dividing it up.",
     "crumbs": [
-      "What are you making?",
+      "What are you trying to do?",
       "2. An interactive page"
     ]
   },
@@ -82,7 +82,7 @@
     "section": "Which one is yours?",
     "text": "Which one is yours?\n\n\n\nWhat people will do\nHow it works\nEffort\n\n\n\n\nFilter, zoom or search a few megabytes of data\nThe page downloads all the data when it opens\nLow. Put the data file beside the page.\n\n\nChange the code or rerun a notebook\nThe browser runs Python or R itself\nMedium. Try marimo or Shinylive.\n\n\nExplore a dataset too big to download\nThe page fetches only the part it needs\nHigh. Prepare the data first.\n\n\n\nAll three can go on GitHub Pages, because no server is involved.",
     "crumbs": [
-      "What are you making?",
+      "What are you trying to do?",
       "2. An interactive page"
     ]
   },
@@ -93,7 +93,7 @@
     "section": "Small data",
     "text": "Small data\n\nSave the data as a CSV or JSON file. Remove any columns that people do not need.\nDecide the one thing people should be able to do first, such as pick a site and see its graph.\nGive both to an AI assistant with the interactive page prompt.\nCheck several values on the page against your original data.\n\nPages that load a data file often fail when you open them straight from a folder, because browsers block it. Ask your assistant how to preview the page on your computer.",
     "crumbs": [
-      "What are you making?",
+      "What are you trying to do?",
       "2. An interactive page"
     ]
   },
@@ -104,7 +104,7 @@
     "section": "Python or R in the browser",
     "text": "Python or R in the browser\nThis works because of WebAssembly (Wasm), which lets a browser run other programming languages. It suits notebooks that you want colleagues to open and change with nothing to install.\nIt has limits. The first visit is slow, memory is about 2 GB, and some packages do not work. Check yours before you start.",
     "crumbs": [
-      "What are you making?",
+      "What are you trying to do?",
       "2. An interactive page"
     ]
   },
@@ -115,7 +115,7 @@
     "section": "Large data",
     "text": "Large data\nYou save the data in a format that can be read in pieces. The page then fetches only the piece on screen.\n\n\n\nYour data\nSave it as\nRead it with\n\n\n\n\nGrids, such as climate, satellite or microscope images\nZarr\nzarrita.js\n\n\nTables with many rows\nParquet\nDuckDB-Wasm\n\n\n\nWhere to put it. Data under 1 GB can sit on GitHub Pages beside your page. Put anything bigger in online storage, such as Cloudflare R2. It has 10 GB free and does not charge for downloads.\nWhat to ask for. Ask your assistant, or whoever sets it up, to show you that:\n\nyour page is allowed to read the storage. The setting is called CORS.\nthe browser can fetch part of a file. These are called range requests. Cloudflare Workers does not offer them for ordinary site files, so keep large data in R2.\nthe data is divided to match how people will look at it. A map for one day and a graph for one place need different arrangements.\n\nFor maps and gridded data, Getting geospatial data into an app goes through this step by step, with a working example.",
     "crumbs": [
-      "What are you making?",
+      "What are you trying to do?",
       "2. An interactive page"
     ]
   },
@@ -190,7 +190,7 @@
     "href": "ai.html#prompts-to-copy",
     "title": "Make it with AI",
     "section": "Prompts to copy",
-    "text": "Prompts to copy\nReplace the words in capitals.\n\nA simple page\nMake a web page from the attached text and images.\nIt is for WHO, and after reading it they should know WHAT.\n\n- Make one HTML file called index.html, with no server.\n- Use my words. Do not add facts, numbers or references.\n- Make it work on phones, and meet WCAG 2.2 level AA for accessibility.\n- Include the author, the date and how to get in touch.\n\nAsk me about anything that is unclear before you start.\n\n\nAn interactive page\nMake a web page that lets people explore the attached data.\nIt is for WHO. The one thing they need to do is WHAT.\n\n- Use only files that GitHub Pages can host, with no server.\n- Explain what each column means to you, so I can correct mistakes.\n- Do not fill in or remove missing values without telling me.\n- Do not rely on colour alone. Offer the data as a table or a download.\n- Make it work with a keyboard and on phones, and meet WCAG 2.2 level AA.\n\nWhen it works, give me five values shown on the page and the matching rows\nin the data, so I can check them.\n\n\nPublish it\nPublish this folder as a public website on GitHub Pages.\n\n- Use relative links, because the address will end in the repository name.\n- Before you upload anything, list every file that will become public. Point out any passwords, keys, personal data or unpublished results, and wait for my answer.\n- Add a README that says what this is, who made it and how it may be used.\n- When it is live, open the address and check that every page, image and data file loads.\n\n\nChange it later\nChange WHAT on this site. Keep everything else the same.\nShow me the change before you publish it, and list the files you edited.",
+    "text": "Prompts to copy\nReplace the words in capitals.\n\nA simple page\nMake a web page from the attached text and images.\nIt is for WHO, and after reading it they should know WHAT.\n\n- Make one HTML file called index.html, with no server.\n- Use my words. Do not add facts, numbers or references.\n- Make it work on phones, and meet WCAG 2.2 level AA for accessibility.\n- Include the author, the date and how to get in touch.\n\nAsk me about anything that is unclear before you start.\n\n\nAn interactive page\nMake a web page that lets people explore the attached data.\nIt is for WHO. The one thing they need to do is WHAT.\n\n- Use only files that GitHub Pages can host, with no server.\n- Explain what each column means to you, so I can correct mistakes.\n- Do not fill in or remove missing values without telling me.\n- Do not rely on colour alone. Offer the data as a table or a download.\n- Make it work with a keyboard and on phones, and meet WCAG 2.2 level AA.\n\nWhen it works, give me five values shown on the page and the matching rows\nin the data, so I can check them.\n\n\nPublish it\nPublish this folder as a public website on GitHub Pages.\n\n- Use relative links, because the address will end in the repository name.\n- Before you upload anything, list every file that will become public. Point out any passwords, keys, personal data or unpublished results, and wait for my answer.\n- Add a README that says what this is, who made it and how it may be used.\n- Give every page its own clear title and one-sentence description, so people can find it in a search.\n- When it is live, open the address and check that every page, image and data file loads.\n\n\nChange it later\nChange WHAT on this site. Keep everything else the same.\nShow me the change before you publish it, and list the files you edited.",
     "crumbs": [
       "Get it online",
       "Make it with AI"
@@ -280,7 +280,7 @@
     "section": "",
     "text": "Check that you really need this. A server costs more effort than a page, because someone has to keep it running and secure. Many apps work as an interactive page instead.",
     "crumbs": [
-      "What are you making?",
+      "What are you trying to do?",
       "3. An app with a server"
     ]
   },
@@ -291,7 +291,7 @@
     "section": "Do you need one?",
     "text": "Do you need one?\nYou do if your page has to:\n\ncheck who someone is, or show different people different things\nkeep data private\nuse a secret key, for example to call a paid AI service\nsave what people type or upload\ndo calculations that are too big for the visitor’s own computer\n\nA password box written into an ordinary web page does not protect anything. The content has already reached the visitor’s browser.",
     "crumbs": [
-      "What are you making?",
+      "What are you trying to do?",
       "3. An app with a server"
     ]
   },
@@ -302,7 +302,7 @@
     "section": "Where to run it",
     "text": "Where to run it\n\n\n\nWhat you need\nWhere to start\n\n\n\n\nPrivate or sensitive data\nYour organisation’s own hosting. Talk to IT before you build.\n\n\nSign-in on an otherwise simple site\nCloudflare Workers with Access\n\n\nA form, a hidden key or a small database\nCloudflare Workers, with some code that runs on the server\n\n\nA Python or R app, such as Streamlit or Shiny\nThis comparison of hosts. It was written for geospatial apps, but applies to others.",
     "crumbs": [
-      "What are you making?",
+      "What are you trying to do?",
       "3. An app with a server"
     ]
   },
@@ -313,7 +313,7 @@
     "section": "Before you build",
     "text": "Before you build\n\nWho will look after it? Name someone to fix it and keep it up to date.\nWho pays, and what happens at the free limit? Some hosts pause the app. Others send a bill, so set a spending limit.\nWho will check that it is secure? Ask a software engineer to look before you collect any information from people. AI-written code can have security faults that you will not see by using it.\nWhen will you review or close it?",
     "crumbs": [
-      "What are you making?",
+      "What are you trying to do?",
       "3. An app with a server"
     ]
   },
@@ -324,14 +324,14 @@
     "section": "Outgrowing GitHub Pages",
     "text": "Outgrowing GitHub Pages\nYou may never need to move. These are the usual reasons:\n\n\n\nLimit on GitHub Pages\nWhat to do\n\n\n\n\n1 GB for the whole site, and 100 MB for one file\nKeep the site there and move the data to separate storage\n\n\nAbout 100 GB of downloads a month\nMove the site to Cloudflare Workers, where requests for files are free and unlimited\n\n\nNo sign-in, forms or saved data\nCloudflare Workers, or your organisation’s hosting\n\n\nNo control over HTTP headers, which some advanced browser tools need\nCloudflare Workers\n\n\nNot for online businesses or payments\nA commercial host\n\n\n\n\nCloudflare Pages or Cloudflare Workers?\nCloudflare Pages still works, and many guides recommend it. For new sites, Cloudflare now recommends Workers. It can publish straight from your GitHub repository, so moving a simple site is usually a small job. The free plan allows 20,000 files, up to 25 MB each.\nYour web address will change unless you use your own domain name. If you expect to move, set one up before you share the site widely.",
     "crumbs": [
-      "What are you making?",
+      "What are you trying to do?",
       "3. An app with a server"
     ]
   },
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Put your text and data online",
+    "title": "Helping get your words and data online",
     "section": "",
     "text": "Will people mainly read it?Text, images and ready-made charts\n    Yes\n    1. A simple websiteFree. The easiest place to start.\n  \n  \n    Will people explore it, with no need to log in?Filters, maps, sliders and searchable data\n    Yes\n    2. An interactive pageUsually free. The work happens in the visitor’s browser.\n  \n  \n    Does it need logins, private data or saved input?Something has to run behind the page\n    3. An app with a serverMore to set up, pay for and look after.\n  \n\nThen follow the same four steps: make it with AI, check it, publish it and count visits.",
     "crumbs": [
@@ -339,9 +339,9 @@
     ]
   },
   {
-    "objectID": "index.html#what-are-you-making",
-    "href": "index.html#what-are-you-making",
-    "title": "Put your text and data online",
+    "objectID": "index.html#what-are-you-trying-to-do",
+    "href": "index.html#what-are-you-trying-to-do",
+    "title": "Helping get your words and data online",
     "section": "",
     "text": "Will people mainly read it?Text, images and ready-made charts\n    Yes\n    1. A simple websiteFree. The easiest place to start.\n  \n  \n    Will people explore it, with no need to log in?Filters, maps, sliders and searchable data\n    Yes\n    2. An interactive pageUsually free. The work happens in the visitor’s browser.\n  \n  \n    Does it need logins, private data or saved input?Something has to run behind the page\n    3. An app with a serverMore to set up, pay for and look after.\n  \n\nThen follow the same four steps: make it with AI, check it, publish it and count visits.",
     "crumbs": [
@@ -351,7 +351,7 @@
   {
     "objectID": "index.html#seven-things-to-know",
     "href": "index.html#seven-things-to-know",
-    "title": "Put your text and data online",
+    "title": "Helping get your words and data online",
     "section": "Seven things to know",
     "text": "Seven things to know\n\n\nA website is a folder of files. The front page is a file called index.html. Images and data sit beside it.\nA host puts that folder online. GitHub Pages is free, and a good first choice.\nInteractive does not have to mean complicated. The visitor’s browser can filter data and draw maps by itself, with no server to run.\nEverything you publish can be copied. That includes the code and all the data behind a chart, not only what shows on the screen.\nAI writes the code, and you check the result. You do not need to read the code, but you do need to know that the numbers and words are right.\nYou can change it at any time. GitHub keeps every version, so you can update a page or go back to an earlier one.\nIt should work for everyone. That includes people who use a screen reader, a keyboard or large text. Ask for this from the start.",
     "crumbs": [
@@ -361,9 +361,9 @@
   {
     "objectID": "index.html#go-straight-to",
     "href": "index.html#go-straight-to",
-    "title": "Put your text and data online",
+    "title": "Helping get your words and data online",
     "section": "Go straight to",
-    "text": "Go straight to\n\nPrompts to copy\nSteps for putting a page on GitHub\nComparing Quarto, Jekyll and Astro\nWorking with a large dataset\nWhat to do if you outgrow GitHub Pages",
+    "text": "Go straight to\n\nPrompts to copy\nSteps for putting a page on GitHub\nComparing Quarto, Jekyll and Astro\nWorking with a large dataset\nHelping people find your site\nWhat to do if you outgrow GitHub Pages",
     "crumbs": [
       "Start here"
     ]
@@ -407,6 +407,17 @@
     "title": "Publish it on GitHub Pages",
     "section": "When it is live",
     "text": "When it is live\n\nOpen the link on a phone, and in a private window where you are not signed in.\nAdd a visitor count before you tell people. It cannot count earlier visits.\nPaste the link into a message to yourself and look at the preview. If there is no title or picture, ask your assistant to add “Open Graph” information to the page.",
+    "crumbs": [
+      "Get it online",
+      "Publish it"
+    ]
+  },
+  {
+    "objectID": "publish.html#help-people-find-it",
+    "href": "publish.html#help-people-find-it",
+    "title": "Publish it on GitHub Pages",
+    "section": "Help people find it",
+    "text": "Help people find it\nLinks matter most. Search engines find most new sites through links from other pages, so link to yours from your staff profile, project page and related sites. It can take weeks to appear.\nThen do these four things:\n\nGive each page its own clear title and one-sentence description. Use the words your readers would search for. These often appear in search results.\nPut the main points in text. Search engines may miss what is only in an image, or only appears after someone uses a control.\nIn Quarto, add two settings. Set site-url to your web address, which also makes a list of your pages, called a sitemap. Set canonical-url: true, which gives each page one official address.\nTell Google about it, if search matters to you. Add your site to Search Console, which is free, and give it the address of your sitemap. It also shows what people searched for.\n\nYou can skip keyword tags, because Google ignores them. You can also skip robots.txt. It only works at the root of a web address, and most GitHub Pages sites sit in a folder below that.",
     "crumbs": [
       "Get it online",
       "Publish it"
