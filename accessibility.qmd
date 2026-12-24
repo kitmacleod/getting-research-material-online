@@ -1,0 +1,60 @@
+---
+title: "Make it work for everyone"
+description: "Some people use a screen reader, a keyboard instead of a mouse, or very large text. An accessible page works for all of them."
+---
+
+::: {.summary}
+**Ask for "WCAG 2.2 level AA" in your first prompt.** This is the usual standard for accessible websites. It is much easier to build in at the start than to add later.
+:::
+
+## Is it a legal requirement?
+
+It may be. In the UK, public sector bodies [must meet WCAG 2.2 AA and publish an accessibility statement](https://www.gov.uk/guidance/accessibility-requirements-for-public-sector-websites-and-apps), with a few exemptions. Other countries have their own rules. Ask your web team what applies to your site.
+
+## A ten-minute check {#a-ten-minute-check}
+
+These come mainly from the World Wide Web Consortium's [Easy Checks](https://www.w3.org/WAI/test-evaluate/easy-checks/).
+
+- [ ] **Keyboard.** Put the mouse away. Use Tab, Enter and the arrow keys. Can you reach and use everything, and always see where you are?
+- [ ] **Zoom.** Enlarge the page to 400%. Can you still read it without scrolling sideways?
+- [ ] **Images.** Does each one have a text description that gives its message?
+- [ ] **Headings.** Do they describe each section, and follow in order?
+- [ ] **Contrast.** Is the text easy to read against its background, including in charts?
+- [ ] **Links.** Does the link text say where it goes? Avoid "click here".
+- [ ] **Titles.** Does the browser tab show a clear name for the page?
+- [ ] **Forms.** Does every box and menu have a visible label?
+- [ ] **Video and audio.** Are there captions or a transcript?
+
+Then run an automatic checker, such as [WAVE](https://wave.webaim.org). Checkers find only some problems, so do both.
+
+## Charts, maps and data
+
+These cause the most trouble in research pages.
+
+- **Do not rely on colour alone.** Add labels, patterns or different line styles.
+- **Say what the chart shows** in the text beside it: "Rainfall rose in nine of twelve months", not "Chart of rainfall".
+- **Give another way to get the numbers,** such as a table or a CSV file. A map is hard to use without sight, so offer a list or a search box too.
+- **Make controls work from the keyboard.** Sliders, menus and map buttons are the ones to test.
+
+W3C has [more advice on complex images](https://www.w3.org/WAI/tutorials/images/complex/).
+
+## Ask your assistant to check
+
+```text
+Check this site against WCAG 2.2 level AA.
+
+- Test it in a real browser with an automatic checker such as axe, in light and dark mode, and at phone width.
+- Test every control with the keyboard only.
+- List each problem, who it affects and how you will fix it.
+- Fix them, test again, and tell me what you could not check.
+```
+
+In Quarto, add `fig-alt` to describe each chart. Quarto can also [run the axe checker for you](https://quarto.org/docs/output-formats/html-accessibility.html).
+
+## Accessibility of this guide
+
+This guide aims to meet WCAG 2.2 level AA. In December 2026 we checked every page with the axe checker, in light and dark mode, at computer and phone widths. It found no failures against that standard. We also tested the home page with a keyboard, and checked that no page scrolls sideways at a width of 320 pixels, which is the same as 400% zoom on a typical laptop.
+
+We have not yet tested it with a screen reader, or with disabled people.
+
+If something does not work for you, please [tell us](https://github.com/kitmacleod/getting-research-material-online/issues).

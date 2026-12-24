@@ -4,6 +4,9 @@ description: "Plain meanings for the terms in this guide."
 toc: false
 ---
 
+**Accessibility**
+:   Making sure that disabled people can use something, including people who cannot see a screen or use a mouse.
+
 **Coding agent**
 :   An AI assistant that can create and change files and run commands, not only chat.
 
@@ -13,17 +16,14 @@ toc: false
 **CORS**
 :   A setting that decides whether a page on one website may read data from another.
 
-**DOI**
-:   A permanent link for a paper, dataset or piece of code, used in citations.
-
-**GitHub**
-:   A website that stores projects and every saved version of them.
-
 **GitHub Actions**
 :   A GitHub feature that runs jobs for you, such as rebuilding a site when you change a page.
 
 **GitHub Pages**
 :   A GitHub feature that shows the files in a repository as a website.
+
+**GitHub**
+:   A website that stores projects and every saved version of them.
 
 **Hosting**
 :   Keeping your files or program on a computer that others can reach over the internet.
@@ -31,20 +31,32 @@ toc: false
 **HTML**
 :   The type of file that web pages are made from.
 
+**HTTP header**
+:   Extra information a host sends with each file, such as who may read it.
+
 **Markdown**
 :   A way of writing headings, lists and links in plain text.
 
 **Object storage**
 :   Online storage made for large files, such as Cloudflare R2 or Amazon S3.
 
+**Range request**
+:   A way for a browser to ask for part of a file instead of all of it.
+
 **Repository**
-:   A project folder on GitHub, with its history. Libraries also use this word for a research archive.
+:   A project folder on GitHub, with its history.
 
 **Server**
 :   A computer that runs a program for your visitors. A website made only of files does not need you to run one.
 
+**Site builder**
+:   A tool that turns plain text files into matching web pages with a menu. Quarto, Jekyll and Astro are examples.
+
 **Static site**
 :   A website made only of files. It can still be interactive, because the visitor's browser does the work.
+
+**WCAG**
+:   The Web Content Accessibility Guidelines, the usual standard for accessible websites. Level AA is the one most rules ask for.
 
 **WebAssembly (Wasm)**
 :   A technology that lets a browser run code written in languages such as Python and R.

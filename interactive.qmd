@@ -1,0 +1,53 @@
+---
+title: "2. An interactive page"
+description: "People can filter, zoom, search or change settings. The data has to be public."
+aliases: [datasets.html]
+---
+
+::: {.summary}
+**Start by asking how big the data is.** With a few megabytes, an interactive page is almost as easy as a simple one. With a large dataset, most of the work goes into storing it and dividing it up.
+:::
+
+## Which one is yours?
+
+| What people will do | How it works | Effort |
+| ------------------------ | ---------------------------- | ----------------- |
+| **Filter, zoom or search** a few megabytes of data | The page downloads all the data when it opens | **Low.** Put the data file beside the page. |
+| **Change the code** or rerun a notebook | The browser runs Python or R itself | **Medium.** Try [marimo](https://docs.marimo.io/guides/wasm/) or [Shinylive](https://shiny.posit.co/py/get-started/shinylive.html). |
+| **Explore a dataset too big to download** | The page fetches only the part it needs | **High.** [Prepare the data](#large-data) first. |
+
+All three can go on [GitHub Pages](publish.qmd), because no server is involved.
+
+## Small data
+
+1. Save the data as a CSV or JSON file. Remove any columns that people do not need.
+2. Decide the **one thing** people should be able to do first, such as pick a site and see its graph.
+3. Give both to an AI assistant with the [interactive page prompt](ai.qmd#an-interactive-page).
+4. Check several values on the page against your original data.
+
+Pages that load a data file often fail when you open them straight from a folder, because browsers block it. Ask your assistant how to preview the page on your computer.
+
+## Python or R in the browser
+
+This works because of **WebAssembly** (Wasm), which lets a browser run other programming languages. It suits notebooks that you want colleagues to open and change with nothing to install.
+
+It has limits. The first visit is slow, memory is [about 2 GB](https://docs.marimo.io/guides/wasm/), and some packages do not work. Check yours before you start.
+
+## Large data {#large-data}
+
+You save the data in a format that can be read in pieces. The page then fetches only the piece on screen.
+
+| Your data | Save it as | Read it with |
+| --- | --- | --- |
+| Grids, such as climate, satellite or microscope images | Zarr | [zarrita.js](https://github.com/manzt/zarrita.js) |
+| Tables with many rows | Parquet | [DuckDB-Wasm](https://duckdb.org/docs/2.0/clients/wasm/overview.html) |
+
+**Where to put it.** Data [under 1 GB](https://scottyhq.github.io/zarrdata) can sit on GitHub Pages beside your page. Put anything bigger in online storage, such as [Cloudflare R2](https://developers.cloudflare.com/r2/pricing/). It has 10 GB free and does not charge for downloads.
+
+**What to ask for.** Ask your assistant, or whoever sets it up, to show you that:
+
+- **your page is allowed to read the storage.** The setting is called CORS.
+- **the browser can fetch part of a file.** These are called range requests. Cloudflare Workers [does not offer them](https://developers.cloudflare.com/workers/static-assets/billing-and-limitations/) for ordinary site files, so keep large data in R2.
+- **the data is divided to match how people will look at it.** A map for one day and a graph for one place need different arrangements.
+
+For maps and gridded data, [Getting geospatial data into an app](https://kitmacleod.github.io/getting-geospatial-data-into-an-app/) goes through this step by step, with a working example.

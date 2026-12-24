@@ -1,0 +1,51 @@
+---
+title: "1. A simple website"
+description: "Pages that people read: text, images, tables and charts."
+aliases: [builders.html]
+---
+
+::: {.summary}
+**One page? Ask AI for a single HTML file. Several pages? Use Quarto.** Both work on GitHub Pages, and both are free.
+:::
+
+## One page
+
+Give an AI assistant your text, images and data, and ask for one HTML file. [This prompt](ai.qmd#prompts-to-copy) is a starting point. Open the file in your browser to see it, then [publish it](publish.qmd).
+
+A single page is enough for a project summary, a set of results or one chart with an explanation.
+
+## Several pages
+
+Copying a menu and a design onto every page soon becomes tedious. A **site builder** does it for you. You write each page as plain text, and it produces matching web pages with a menu and search.
+
+You write in **Markdown**, which looks like this:
+
+```markdown
+## Results
+
+Rainfall was **12% higher** than average. See the [full table](results.csv).
+
+![Bar chart. Rainfall was above average in nine of twelve months.](rain.png)
+```
+
+## Choose a tool
+
+| Tool | Choose it for | Pluses | Minuses |
+| ------------- | ------------------ | ------------------------ | ------------------------ |
+| **Plain HTML** | One page | Nothing to install. AI assistants write it well. | Hard to keep many pages matching |
+| [**Quarto**](https://quarto.org) | Reports, notebooks, guides and slides | Runs Python, R and Julia, so charts come straight from your analysis. Publishes with one command. | You install it. An unusual design takes more work. |
+| [**Jekyll**](https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/about-github-pages-and-jekyll) | A blog, or a few text pages | Built into GitHub Pages, so there is nothing to install | Only some plugins work. It does not run notebooks. |
+| [**Astro**](https://docs.astro.build/en/guides/deploy/github) | A site with its own design, or many interactive parts | Full control of the design. [Pages stay light](https://docs.astro.build/en/concepts/islands/). | More to learn and maintain, even with AI doing most of the coding |
+
+If your group already uses another tool, such as Hugo or MkDocs, GitHub Pages can publish that too.
+
+## Start a Quarto site
+
+1. [Install Quarto](https://quarto.org/docs/get-started/).
+2. Ask a coding agent to turn your documents or notebooks into a Quarto website. Or run `quarto create project website my-site` yourself.
+3. Run `quarto preview` to see it on your computer.
+4. Put the folder in a public GitHub repository, then run [`quarto publish gh-pages`](https://quarto.org/docs/publishing/github-pages).
+
+GitHub can then rebuild the site each time you change a page. The feature is called **GitHub Actions**, and an agent can set it up.
+
+This guide is a Quarto site. You can [look at its files](https://github.com/kitmacleod/getting-research-material-online) and copy the setup.

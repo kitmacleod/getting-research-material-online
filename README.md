@@ -1,6 +1,6 @@
 # Getting research material online
 
-A short guide for researchers who have a paper, some data or a small tool and want other people to see it.
+A short guide to websites and interactive pages for researchers who are not web developers.
 
 **Read it at <https://kitmacleod.github.io/getting-research-material-online/>**
 

@@ -1,0 +1,54 @@
+---
+title: "Publish it on GitHub Pages"
+description: "Turn a folder of files into a public web address. You can do it all in your browser."
+aliases: [website.html]
+---
+
+::: {.summary}
+**Everything here will be public.** Do the [checks](checks.qmd) first. If you use a coding agent, you can give it [this prompt](ai.qmd#publish-it) instead of following the steps.
+:::
+
+## How it works
+
+GitHub is a website that stores projects. Three words cover most of what you need:
+
+- A **repository** is a project folder, with its full history.
+- To **commit** is to save a new version.
+- **GitHub Pages** shows the files in a repository as a website.
+
+## Publish from your browser
+
+1. Make sure your main page is called `index.html`.
+2. Create an account at [github.com](https://github.com). Your username will be part of the web address.
+3. Create a new repository. Give it a short, descriptive name and make it **Public**.
+4. Choose **Add file**, then **Upload files**. Drag in your page with any images and data it uses, up to [25 MB each](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github). Choose **Commit changes** to save them.
+5. Open **Settings**, then **Pages**. Under **Source**, pick **Deploy from a branch**. Choose `main` and `/ (root)`, then **Save**.
+6. Wait [up to 10 minutes](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site), then open `https://USERNAME.github.io/REPOSITORY/`, using your own names.
+
+To change the site, upload a new version of the file. The site updates itself.
+
+A [Quarto site](simple.qmd#start-a-quarto-site) has its own publishing command.
+
+## When it is live
+
+- Open the link on a phone, and in a private window where you are not signed in.
+- [Add a visitor count](visitors.qmd) before you tell people. It cannot count earlier visits.
+- Paste the link into a message to yourself and look at the preview. If there is no title or picture, ask your assistant to add "Open Graph" information to the page.
+
+## If it does not work
+
+| What you see | What to try |
+| --- | --- |
+| "404", or "not found" | Wait 10 minutes. Then check that the page is called `index.html` and is not inside another folder. |
+| The page loads, but images or data are missing | Upload the missing files. Check that names match exactly, including capital letters. |
+| Some folders are missing | Add an empty file called `.nojekyll`. Without it, GitHub [skips some names, such as those that start with an underscore](https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/about-github-pages-and-jekyll). |
+| It works on your computer but not online | Ask your assistant to look for links to files on your own computer. |
+| You still see the old version | Reload the page. Your browser may have kept a copy. |
+
+## Can it be private?
+
+Not usually. On ordinary plans, a GitHub Pages site is [public even if the repository is private](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site). To limit who can open it, see [An app with a server](app.qmd#where-to-run-it).
+
+## If you do not want to use GitHub
+
+[Netlify Drop](https://app.netlify.com/drop) lets you drag a folder onto a web page to put it online. It is quicker to start, but has a smaller free allowance. A related guide [compares the free hosts](https://kitmacleod.github.io/getting-geospatial-data-into-an-app/hosting.html#for-files-only).

@@ -1,0 +1,76 @@
+---
+title: "Make it with AI"
+description: "What to ask for, and prompts to copy. You describe the page, and the assistant writes the code."
+---
+
+::: {.summary}
+**Say who it is for and what they should be able to do.** Leave the technical choices to the assistant, but set the limits: public files only, no server, and accessible to everyone.
+:::
+
+## Which kind of assistant?
+
+- **A chat assistant** gives you files to download. You put them on GitHub yourself. This is enough for one page.
+- **A coding agent**, such as Claude Code or Codex, works in a folder on your computer or on GitHub. It can make many files, test them and publish them for you. Use one for a site with several pages, or one you will keep changing.
+
+Before you give an assistant unpublished or sensitive data, check that your organisation allows it. Made-up data with the same columns is often enough to build the page.
+
+## Prompts to copy {#prompts-to-copy}
+
+Replace the words in capitals.
+
+### A simple page
+
+```text
+Make a web page from the attached text and images.
+It is for WHO, and after reading it they should know WHAT.
+
+- Make one HTML file called index.html, with no server.
+- Use my words. Do not add facts, numbers or references.
+- Make it work on phones, and meet WCAG 2.2 level AA for accessibility.
+- Include the author, the date and how to get in touch.
+
+Ask me about anything that is unclear before you start.
+```
+
+### An interactive page {#an-interactive-page}
+
+```text
+Make a web page that lets people explore the attached data.
+It is for WHO. The one thing they need to do is WHAT.
+
+- Use only files that GitHub Pages can host, with no server.
+- Explain what each column means to you, so I can correct mistakes.
+- Do not fill in or remove missing values without telling me.
+- Do not rely on colour alone. Offer the data as a table or a download.
+- Make it work with a keyboard and on phones, and meet WCAG 2.2 level AA.
+
+When it works, give me five values shown on the page and the matching rows
+in the data, so I can check them.
+```
+
+### Publish it
+
+```text
+Publish this folder as a public website on GitHub Pages.
+
+- Use relative links, because the address will end in the repository name.
+- Before you upload anything, list every file that will become public. Point out any passwords, keys, personal data or unpublished results, and wait for my answer.
+- Add a README that says what this is, who made it and how it may be used.
+- When it is live, open the address and check that every page, image and data file loads.
+```
+
+### Change it later
+
+```text
+Change WHAT on this site. Keep everything else the same.
+Show me the change before you publish it, and list the files you edited.
+```
+
+## Working well together
+
+- **Change one thing at a time.** It is easier to see what went wrong.
+- **Describe what you see, not the cause.** For example, "the map is blank on my phone". Paste in any error message.
+- **Ask for a plain explanation** of anything you will have to look after.
+- **Start again if it goes round in circles.** A new chat with a clearer request is often quicker.
+
+[Building with AI](https://kitmacleod.github.io/building-with-ai/) covers this in more depth.

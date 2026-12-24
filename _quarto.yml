@@ -6,13 +6,19 @@ project:
   resources:
     - assets/fonts
     - visits.js
+    - assets/access.js
+    - assets/preview.png
 
 website:
   title: "Getting research material online"
-  description: "A short guide for researchers who have a paper, some data or a small tool and want other people to see it."
+  description: "A short guide to websites and interactive pages for researchers who are not web developers."
   site-url: https://kitmacleod.github.io/getting-research-material-online
   repo-url: https://github.com/kitmacleod/getting-research-material-online
   favicon: assets/favicon.svg
+  image: assets/preview.png
+  image-alt: "Put your text and data online. A guide for researchers who are not web developers."
+  open-graph: true
+  twitter-card: true
   page-navigation: true
   search: true
   sidebar:
@@ -20,31 +26,31 @@ website:
     collapse-level: 2
     contents:
       - href: index.qmd
-        text: Find your route
-      - section: "The four routes"
+        text: Start here
+      - section: "What are you making?"
         contents:
-          - href: private.qmd
-            text: "1. Share it privately"
-          - href: archive.qmd
-            text: "2. Archive it, get a DOI"
-          - href: website.qmd
-            text: "3. Make a free website"
-          - href: server.qmd
-            text: "4. Run an app"
-      - section: "Help with the details"
+          - href: simple.qmd
+            text: "1. A simple website"
+          - href: interactive.qmd
+            text: "2. An interactive page"
+          - href: app.qmd
+            text: "3. An app with a server"
+      - section: "Get it online"
         contents:
+          - href: ai.qmd
+            text: Make it with AI
+          - href: accessibility.qmd
+            text: Make it work for everyone
           - href: checks.qmd
-            text: Before you share
-          - href: builders.qmd
-            text: Choosing a site builder
-          - href: datasets.qmd
-            text: Interactive pages and data
+            text: Check it
+          - href: publish.qmd
+            text: Publish it
           - href: visitors.qmd
-            text: See who is using it
-          - href: words.qmd
-            text: Words explained
+            text: Count visits
+      - href: words.qmd
+        text: Words explained
   page-footer:
-    left: "Prices and limits checked in December 2026. Visits are counted with [GoatCounter](https://www.goatcounter.com/help/privacy), without cookies."
+    left: "Prices and limits checked in December 2026. [Accessibility](accessibility.qmd#accessibility-of-this-guide). Visits are counted with [GoatCounter](https://www.goatcounter.com/help/privacy), without cookies."
     right: "[Suggest a change](https://github.com/kitmacleod/getting-research-material-online/issues)"
 
 format:
@@ -60,6 +66,6 @@ format:
     toc-depth: 2
     code-copy: true
     code-overflow: wrap
-    anchor-sections: true
+    anchor-sections: false
     include-after-body:
-      text: <script src="visits.js"></script>
+      text: <script src="visits.js"></script><script src="assets/access.js"></script>
