@@ -1,0 +1,49 @@
+---
+title: "4. Run an app"
+description: "For anything that needs a program running somewhere, and for websites that have outgrown GitHub Pages."
+---
+
+::: {.summary}
+**Check that you really need this.** A program that keeps running needs someone to look after it, and often costs money. Many interactive pages [work as a free website](datasets.qmd).
+:::
+
+## Do you need one? {#do-you-need-one}
+
+You do if your page has to:
+
+- check who someone is, or show different people different things
+- keep data private
+- use a secret key, for example to call a paid AI service
+- save what people type or upload
+- do calculations that are too big for the visitor's own computer
+
+Filters, sliders, maps and charts do not need one. The visitor's browser can do that work.
+
+## Where to run it
+
+| What you need | Where to start |
+| --------------------------- | ------------------------------------ |
+| Private or sensitive data | Your organisation's own hosting. Talk to IT before you build. |
+| Sign-in on an otherwise simple site | [Cloudflare Workers with Access](https://developers.cloudflare.com/changelog/post/2025-10-03-one-click-access-for-workers/) |
+| A form, a hidden key or a small database | [Cloudflare Workers](https://developers.cloudflare.com/workers/), with some code that runs on the server |
+| A Python or R app | [This comparison of hosts](https://kitmacleod.github.io/getting-geospatial-data-into-an-app/hosting.html#for-apps-that-run-python-or-r). It was written for geospatial apps, but applies to others. |
+
+Before you share it, decide who will fix it, who pays, and when you will review or close it.
+
+## Outgrowing GitHub Pages {#outgrowing-github-pages}
+
+You may never need to move. These are the usual reasons:
+
+| Limit on GitHub Pages | What to do |
+| --------------------------- | ------------------------------------ |
+| [1 GB for the whole site](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits), and 100 MB for one file | Keep the site there and [move the data to separate storage](datasets.qmd#large-data) |
+| [About 100 GB of downloads a month](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits) | Move the site to Cloudflare Workers, where [requests for files are free and unlimited](https://developers.cloudflare.com/workers/static-assets/billing-and-limitations/) |
+| No sign-in, forms or saved data | Cloudflare Workers, or your organisation's hosting |
+| [No control over HTTP headers](https://github.com/orgs/community/discussions/13309), which some advanced browser tools need | Cloudflare Workers |
+| [Not for online businesses or payments](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits) | A commercial host |
+
+### Cloudflare Pages or Cloudflare Workers?
+
+Cloudflare Pages still works, and many guides recommend it. For new sites, [Cloudflare now recommends Workers](https://developers.cloudflare.com/pages/). It can publish straight from your GitHub repository, so moving a simple site is usually a small job. The free plan allows [20,000 files, up to 25 MB each](https://developers.cloudflare.com/workers/platform/limits/).
+
+Your web address will change unless you use your own domain name. If you expect to move, set one up before you share the site widely.

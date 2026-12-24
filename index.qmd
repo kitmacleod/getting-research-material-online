@@ -1,0 +1,50 @@
+---
+title: "Getting your research material online"
+description: "You have a paper, some data or a small tool, and you want other people to see it. Answer up to three questions to find the simplest way."
+---
+
+```{=html}
+<div class="choose">
+  <div class="choose-row">
+    <a class="q" href="private.html"><strong>Is it only for people you choose?</strong><span class="note">Your team, or others in your organisation</span></a>
+    <div class="yes">If yes</div>
+    <a class="a" href="private.html"><strong>1. Share it privately</strong><span class="note">Use a shared folder you already have</span></a>
+  </div>
+  <div class="down">If no, anyone can see it</div>
+  <div class="choose-row">
+    <a class="q" href="archive.html"><strong>Is it a finished paper or dataset?</strong><span class="note">Something people will download, use or cite</span></a>
+    <div class="yes">If yes</div>
+    <a class="a" href="archive.html"><strong>2. Archive it, get a DOI</strong><span class="note">Upload the files to a research archive</span></a>
+  </div>
+  <div class="down">If no, or you want a web page as well</div>
+  <div class="choose-row">
+    <a class="q" href="server.html#do-you-need-one"><strong>Will it work without logins?</strong><span class="note">True of most reports, charts and maps</span></a>
+    <div class="yes">If yes</div>
+    <a class="a" href="website.html"><strong>3. Make a free website</strong><span class="note">Put your files on GitHub Pages and send a link</span></a>
+  </div>
+  <div class="down">If no</div>
+  <div class="choose-row">
+    <a class="a" href="server.html"><strong>4. Run an app</strong><span class="note">A program has to keep running somewhere</span></a>
+  </div>
+</div>
+```
+
+Whichever you choose, spend five minutes on [Before you share](checks.qmd).
+
+## Look up what you have
+
+| What you have | For your team or organisation | For anyone |
+| ---------------------- | ---------------------------- | ---------------------------- |
+| **A paper or report** | [Shared folder](private.qmd) | [Archive it](archive.qmd#papers), and add a [web page](website.qmd) if you want a readable summary |
+| **A dataset** | [Shared folder](private.qmd), with a note explaining it | [Archive it](archive.qmd#data). To let people explore it, see [Interactive pages and data](datasets.qmd) |
+| **A web page or chart made with AI** | [Send the file](private.qmd#a-web-page) | [Free website](website.qmd) |
+| **A notebook or several pages** | [Send it as a web page or PDF](private.qmd#a-web-page) | [Free website, built with Quarto](builders.qmd) |
+| **An app with logins, private data or saved input** | [Run an app](server.qmd) | [Run an app](server.qmd) |
+
+You can combine routes. A common pattern is to archive the paper and data for the long term, and make a small website that explains them and links to both.
+
+## Already have a website?
+
+- [See who is using it](visitors.qmd)
+- [Check whether you have outgrown GitHub Pages](server.qmd#outgrowing-github-pages)
+- [Move from one page to several](builders.qmd)

@@ -1,0 +1,30 @@
+---
+title: "Choosing a site builder"
+description: "A site builder turns simple text files into a set of matching web pages with a menu."
+---
+
+::: {.summary}
+**One page? You do not need one. Several pages? Start with Quarto.** It was made for research, and it can include your code, charts and references.
+:::
+
+## The options
+
+| Option | Choose it for | Pluses | Minuses |
+| ------------- | ------------------ | ------------------------ | ------------------------ |
+| **Plain HTML** | One page or a small tool | Nothing to install. AI assistants write it well. | Hard to keep many pages matching |
+| [**Quarto**](https://quarto.org) | Reports, notebooks, guides, books and slides | Runs Python, R and Julia. Handles references. Publishes with one command. | You install it. An unusual design takes more work. |
+| [**Jekyll**](https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/about-github-pages-and-jekyll) | A simple blog or a few text pages | Built into GitHub Pages, so there is nothing to install | Only some plugins work. It does not run notebooks. |
+| [**Astro**](https://docs.astro.build/en/guides/deploy/github) | A project site with its own design, or many interactive parts | Full control of the design. [Pages stay light](https://docs.astro.build/en/concepts/islands/). | You need Node.js and some web development, or an AI assistant that has both |
+
+If your group already uses another tool, such as Hugo or MkDocs, that will work too. GitHub Pages can publish the files that any of them produce.
+
+## Publish a Quarto site
+
+1. [Install Quarto](https://quarto.org/docs/get-started/).
+2. Ask your AI assistant to turn your documents or notebooks into a Quarto website, or run `quarto create project website my-site`.
+3. Run `quarto preview` to see it on your computer.
+4. Put the folder in a public GitHub repository, then run [`quarto publish gh-pages`](https://quarto.org/docs/publishing/github-pages).
+
+After that, GitHub can rebuild the site each time you change a page. This uses a feature called **GitHub Actions**, and an AI assistant can set it up for you.
+
+This guide is a Quarto site. You can [look at its files](https://github.com/kitmacleod/getting-research-material-online) and copy the setup.

@@ -1,0 +1,26 @@
+---
+title: "Before you share"
+description: "Five minutes of checks. They matter most when anyone will be able to see your work."
+---
+
+## Every time
+
+- [ ] **You are allowed to share it.** Check with co-authors, data owners, your funder and any agreement you signed.
+- [ ] **There is nothing private in it.** Look for names, email addresses, exact locations, comments, hidden spreadsheet sheets and file paths.
+- [ ] **You have checked the content yourself.** AI can invent numbers, references and quotations that look right.
+- [ ] **It says what it is.** Include who made it, the date, where the data came from and what it should not be used for.
+- [ ] **Someone else has opened it.** Ask a colleague to use the link while you watch.
+
+## If it will be public
+
+- [ ] **There are no passwords or keys in the files.** Visitors can read all the code behind a web page.
+- [ ] **The history is clean too.** On GitHub, deleting a file does not remove it from earlier versions.
+- [ ] **It has a licence.** Without one, people do not know whether they may reuse it. [Choose a License](https://choosealicense.com) helps with code, and [Creative Commons](https://creativecommons.org/share-your-work/) with text and data.
+- [ ] **People can read it.** Check it on a phone, with a keyboard only, and that images have text descriptions.
+- [ ] **There is a way to contact you**, so that people can report mistakes.
+
+::: {.summary}
+**If you publish a password or key by mistake,** cancel it straight away with whoever issued it. Deleting the file is not enough. If it was personal data, tell your data protection team.
+:::
+
+Making the tool itself? [Building with AI](https://kitmacleod.github.io/building-with-ai/) covers how to check that it gives the right answers.

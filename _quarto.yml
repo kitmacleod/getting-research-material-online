@@ -1,0 +1,65 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+  resources:
+    - assets/fonts
+    - visits.js
+
+website:
+  title: "Getting research material online"
+  description: "A short guide for researchers who have a paper, some data or a small tool and want other people to see it."
+  site-url: https://kitmacleod.github.io/getting-research-material-online
+  repo-url: https://github.com/kitmacleod/getting-research-material-online
+  favicon: assets/favicon.svg
+  page-navigation: true
+  search: true
+  sidebar:
+    style: docked
+    collapse-level: 2
+    contents:
+      - href: index.qmd
+        text: Find your route
+      - section: "The four routes"
+        contents:
+          - href: private.qmd
+            text: "1. Share it privately"
+          - href: archive.qmd
+            text: "2. Archive it, get a DOI"
+          - href: website.qmd
+            text: "3. Make a free website"
+          - href: server.qmd
+            text: "4. Run an app"
+      - section: "Help with the details"
+        contents:
+          - href: checks.qmd
+            text: Before you share
+          - href: builders.qmd
+            text: Choosing a site builder
+          - href: datasets.qmd
+            text: Interactive pages and data
+          - href: visitors.qmd
+            text: See who is using it
+          - href: words.qmd
+            text: Words explained
+  page-footer:
+    left: "Prices and limits checked in December 2026."
+    right: "[Suggest a change](https://github.com/kitmacleod/getting-research-material-online/issues)"
+
+format:
+  html:
+    lang: en-GB
+    respect-user-color-scheme: true
+    theme:
+      light: [assets/light.scss, assets/site.scss]
+      dark: [assets/dark.scss, assets/site.scss]
+    css: assets/fonts.css
+    toc: true
+    toc-title: "On this page"
+    toc-depth: 2
+    code-copy: true
+    code-overflow: wrap
+    anchor-sections: true
+    include-after-body:
+      text: <script src="visits.js"></script>

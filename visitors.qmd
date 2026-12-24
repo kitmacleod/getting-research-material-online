@@ -1,0 +1,47 @@
+---
+title: "See who is using it"
+description: "Count visits, see where they come from, and find out what people do with your work."
+---
+
+::: {.summary}
+**Start with GoatCounter.** It is free for reasonable public use, simple to read, and uses no cookies. GitHub Pages does not show you visitor numbers itself.
+:::
+
+## Add GoatCounter
+
+1. Sign up at [goatcounter.com](https://www.goatcounter.com) and choose a code. Your figures will be at `https://CODE.goatcounter.com`.
+2. Add this line to every page, just before `</body>`, with your own code in it:
+
+```html
+<script data-goatcounter="https://CODE.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+```
+
+3. Open your site, then look for the visit in GoatCounter.
+
+With a site builder, you add the line once and it appears on every page. In Quarto, use [`include-after-body`](https://quarto.org/docs/output-formats/html-basics.html#includes).
+
+To count clicks on a download link, [add `data-goatcounter-click`](https://goatcounter.com/help/events) to it. To leave out your own visits, open your site once with `#toggle-goatcounter` at the end of the address.
+
+## Other options
+
+| Service | Cost | Choose it when |
+| ------------------ | ------------------ | ------------------------------ |
+| [**GoatCounter**](https://www.goatcounter.com) | Free for reasonable public use | You want simple counts |
+| [**Cloudflare Web Analytics**](https://developers.cloudflare.com/web-analytics/about/) | Free | You already use Cloudflare, or want to know how fast your pages load. Shows the [last six months](https://developers.cloudflare.com/web-analytics/faq/). |
+| [**Umami**](https://docs.umami.is/docs/cloud/faq) | Free plan, keeps six months | You want to follow actions as well as visits, or run it on your own server |
+| [**Plausible**](https://plausible.io/docs/subscription-plans) | Paid, after a 30-day trial | A team needs a shared dashboard |
+| **Google Analytics** | Free | Your organisation requires it. It collects more, so you will need to deal with consent. |
+
+## What the numbers can and cannot tell you
+
+They show how many visits you had, roughly which countries they came from and which sites sent them. They do not tell you **who** visited. Ad blockers also hide some people, so treat the numbers as a minimum.
+
+To find out who uses your work and why:
+
+- put a contact address or a short feedback form on the page
+- ask people to cite the [DOI](archive.qmd), which can be tracked in papers
+- look at views and downloads on the archive's own page
+
+## Privacy
+
+GoatCounter says that you [probably do not need a consent notice](https://www.goatcounter.com/gdpr), but it is not giving legal advice, and rules differ between countries. Check your organisation's policy, and say on your site that you count visits.

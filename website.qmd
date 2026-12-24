@@ -1,0 +1,57 @@
+---
+title: "3. Make a free website"
+description: "Put a page, report, chart or map online with GitHub Pages, and send people a link."
+---
+
+::: {.summary}
+**GitHub Pages is a good first choice.** It is free, needs nothing installed, and keeps your files and their history together. Everything on it is public.
+:::
+
+GitHub keeps your files in a **repository**, which is a project folder with a history. GitHub Pages shows that folder as a website.
+
+## Do it in your browser
+
+You need a page saved as an `.html` file. If you have a document or notebook, turn it into one with [Quarto](builders.qmd) or ask an AI assistant to.
+
+1. Rename your main page `index.html`. Do the [checks](checks.qmd) now, before anything is public.
+2. Create an account at [github.com](https://github.com). Your username will be part of the web address.
+3. Create a new repository. Give it a short, descriptive name and make it **Public**.
+4. Choose **Add file**, then **Upload files**. Drag in your page with any images and data it uses, up to [25 MB each](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github). Choose **Commit changes** to save them.
+5. Open **Settings**, then **Pages**. Under **Source**, pick **Deploy from a branch**. Choose `main` and `/ (root)`, then **Save**.
+6. Wait [up to 10 minutes](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site), then open `https://USERNAME.github.io/REPOSITORY/`, using your own names.
+
+To change the site, upload a new version of the file. The site updates itself.
+
+## Or ask a coding agent
+
+An agent that can use your GitHub account can do all of this. Copy this and change it to suit:
+
+```text
+Publish this folder as a public website on GitHub Pages.
+
+- Keep it to files only, with no server.
+- Use relative links, because the address will end in the repository name.
+- Before you upload anything, list every file that will become public. Point out any passwords, keys, personal data or unpublished results, and wait for my answer.
+- Add a README that says what this is, who made it and how it may be used.
+- When it is live, open the address and check that every page, image and data file loads.
+```
+
+## Share it
+
+- Open the link on a phone, and in a private window where you are not signed in.
+- Give the page a clear title and one sentence that says who it is for.
+- Put the link where people will look: your paper, profile, email signature and project page.
+- [Add a visitor count](visitors.qmd) before you announce it. It cannot count earlier visits.
+
+## If it does not work
+
+| What you see | Try this |
+| --- | --- |
+| "404 – not found" | Wait 10 minutes. Then check that the page is called `index.html` and is not inside another folder. |
+| The page loads, but images or data are missing | Upload the missing files. Check that names match exactly, including capital letters. |
+| Some folders are missing | Add an empty file called `.nojekyll`. Without it, GitHub [skips names that start with `_` or `.`](https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/about-github-pages-and-jekyll). |
+| It worked on your computer but not online | Ask your AI assistant to look for links to files on your own computer. |
+
+## If you do not want to use GitHub
+
+[Netlify Drop](https://app.netlify.com/drop) lets you drag a folder onto a web page to put it online. It is quicker to start, but has a smaller free allowance. A related guide [compares the free hosts](https://kitmacleod.github.io/getting-geospatial-data-into-an-app/hosting.html#for-files-only).
