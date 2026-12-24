@@ -27,6 +27,8 @@ website:
     contents:
       - href: index.qmd
         text: Start here
+      - href: compare.qmd
+        text: "Claude, Copilot, ChatGPT or GitHub?"
       - section: "What are you trying to do?"
         contents:
           - href: simple.qmd

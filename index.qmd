@@ -25,7 +25,9 @@ canonical-url: https://kitmacleod.github.io/getting-research-material-online/
 </ol>
 ```
 
-Then follow the same four steps: [make it with AI](ai.qmd), [check it](checks.qmd), [publish it](publish.qmd) and [count visits](visitors.qmd).
+**Already use Claude, Copilot or ChatGPT?** They can share pages too, and sometimes that is all you need. [See how they compare with GitHub Pages](compare.qmd).
+
+To make your own site, follow the same four steps: [make it with AI](ai.qmd), [check it](checks.qmd), [publish it](publish.qmd) and [count visits](visitors.qmd).
 
 ## Seven things to know
 
@@ -41,6 +43,7 @@ Then follow the same four steps: [make it with AI](ai.qmd), [check it](checks.qm
 
 ## Go straight to
 
+- [Claude, Copilot, ChatGPT or GitHub?](compare.qmd)
 - [Prompts to copy](ai.qmd#prompts-to-copy)
 - [Steps for putting a page on GitHub](publish.qmd#publish-from-your-browser)
 - [Comparing Quarto, Jekyll and Astro](simple.qmd#choose-a-tool)

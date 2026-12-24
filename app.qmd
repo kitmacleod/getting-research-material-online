@@ -27,6 +27,7 @@ A password box written into an ordinary web page does not protect anything. The 
 | What you need | Where to start |
 | --------------------------- | ------------------------------------ |
 | Private or sensitive data | Your organisation's own hosting. Talk to IT before you build. |
+| A small tool for colleagues | The AI tool you already use may be enough. [Compare them](compare.qmd). |
 | Sign-in on an otherwise simple site | [Cloudflare Workers with Access](https://developers.cloudflare.com/changelog/post/2025-10-03-one-click-access-for-workers/) |
 | A form, a hidden key or a small database | [Cloudflare Workers](https://developers.cloudflare.com/workers/), with some code that runs on the server |
 | A Python or R app, such as Streamlit or Shiny | [This comparison of hosts](https://kitmacleod.github.io/getting-geospatial-data-into-an-app/hosting.html#for-apps-that-run-python-or-r). It was written for geospatial apps, but applies to others. |

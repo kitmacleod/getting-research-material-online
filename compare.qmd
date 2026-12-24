@@ -1,0 +1,58 @@
+---
+title: "Claude, Copilot, ChatGPT or GitHub?"
+pagetitle: "Claude, Copilot, ChatGPT or GitHub Pages for sharing research?"
+description: "Your AI tool can probably share a page by itself. When is that enough, and what does Quarto on GitHub Pages add?"
+---
+
+::: {.summary}
+**To show colleagues something soon, share it from the AI tool you already use.** For something public that you want to last, grow or be cited, use Quarto on GitHub Pages. Your AI tool can still write it.
+:::
+
+## Which one should I use?
+
+| What you want | Use |
+| ------------------------------ | ------------------------------------ |
+| Show a draft or a chart to a few colleagues | Claude, Copilot or ChatGPT, whichever they can open |
+| Keep it inside an organisation that uses Microsoft 365 | Copilot and SharePoint |
+| Make a small tool with sign-in or saved answers | Claude, Copilot or ChatGPT, after the [checks for an app](app.qmd#before-you-build) |
+| Publish one interactive page quickly | Claude or ChatGPT, if your organisation allows public links |
+| Publish a guide, a project site or results that people will return to | Quarto on GitHub Pages |
+| Publish charts that come straight from your Python or R code | Quarto on GitHub Pages |
+
+## How they compare
+
+| Feature | Claude | Microsoft 365 Copilot | ChatGPT | Quarto on GitHub Pages |
+| ---------- | --------------- | --------------- | --------------- | --------------- |
+| **What you make** | An artifact: a page, document, slides or sheet | A Copilot Page, a [web page in SharePoint](https://support.microsoft.com/en-us/sharepoint/create-edit-publish-html-pages) or a [small app](https://learn.microsoft.com/en-us/copilot/manage/app-builder-migration) | A [Site](https://learn.chatgpt.com/docs/sites): a website or small app | A website with as many pages as you need |
+| **Who can open it** | [People you choose, or anyone with the link](https://support.claude.com/en/articles/9547008-share-artifacts) | Mainly your organisation. [Guests must sign in to a SharePoint site](https://learn.microsoft.com/en-us/sharepoint/turn-external-sharing-on-or-off). | [People you choose, or anyone](https://learn.chatgpt.com/docs/sites/publishing-and-sharing) | Anyone |
+| **What may stop you** | Public links [start switched off](https://code.claude.com/docs/en/artifacts#control-public-sharing) on most Team and Enterprise plans | [Copilot Pages do not open for guests](https://learn.microsoft.com/en-us/microsoft-365/loop/cpcn-permission) from a link | Public sites [start switched off](https://learn.chatgpt.com/docs/enterprise/sites) on Enterprise plans | Some organisations have rules about using GitHub |
+| **Cost** | Free for documents, slides and sheets. [A paid plan](https://support.claude.com/en/articles/9547008-share-artifacts) for new web pages. | A Copilot licence to create with Copilot. Apps also use paid credits. | A paid plan. [Charges for heavy use](https://learn.chatgpt.com/docs/sites/usage-and-cost) start in February 2027. | Free |
+| **Web address** | A claude.ai link | Your organisation's SharePoint address | A ChatGPT address, or [your own domain where available](https://learn.chatgpt.com/docs/sites/managing-a-site) | A github.io address, or your own domain |
+| **Room for data** | [23 MB for a page](https://code.claude.com/docs/en/artifacts#page-constraints) made in Claude Code | [10 MB for an HTML file](https://support.microsoft.com/en-us/sharepoint/create-edit-publish-html-pages) | [10 GB database](https://learn.chatgpt.com/docs/sites) for each site | [1 GB for the site](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits) |
+| **Data from other websites** | Not on a page [shared by public link](https://support.claude.com/en/articles/9547008-share-artifacts) | [Blocked](https://support.microsoft.com/en-us/sharepoint/create-edit-publish-html-pages) in SharePoint web pages | Yes | Yes, if the data is public and its host allows it |
+| **Sign-in and saved answers** | Yes | Yes, in an app | Yes | No |
+
+These products change every few months. We checked this table in December 2026 against each company's own documentation. Your organisation may have switched some features off.
+
+## What GitHub Pages and Quarto add
+
+- **You keep the files.** They are ordinary text and web files. You can move them to another host, or work on them with a different AI tool.
+- **It does not depend on an AI subscription.** The site stays up if you change tools or your plan ends.
+- **It can come straight from your analysis.** Quarto runs your Python, R or Julia code and puts the results on the page. When the data changes, you run it again.
+- **Every change is recorded.** You can see what changed, when and by whom, and go back. Colleagues can suggest corrections.
+- **It works as a proper site.** You get many pages, one menu and a search box, and [search engines can list it](publish.qmd#help-people-find-it).
+- **Other people can reuse it.** They can see how it was made and copy it, which suits open research.
+
+## What it costs you
+
+- **More setting up.** Your first site means a GitHub account, some new words and a few settings. The AI tools share a page with a button.
+- **It is public.** For anything private, use SharePoint, or an AI tool that your organisation has approved for that data.
+- **It cannot save anything.** Sign-in and forms need [an app with a server](app.qmd).
+
+## Use both
+
+1. Make a first version in Claude, Copilot or ChatGPT, and share it with a few colleagues.
+2. When it is worth keeping, ask for the page as an HTML file, or for the text as a Quarto page.
+3. [Check it](checks.qmd), then [publish it on GitHub Pages](publish.qmd).
+
+Whichever you choose, **ask one of your readers to open the link on their work computer** before you send it to everyone. Some workplaces block AI websites, including pages that other people have shared from them.
