@@ -1,5 +1,6 @@
 ---
 title: "Make it with AI"
+pagetitle: "Prompts for making a website with AI"
 description: "What to ask for, and prompts to copy. You describe the page, and the assistant writes the code."
 ---
 
@@ -56,6 +57,7 @@ Publish this folder as a public website on GitHub Pages.
 - Use relative links, because the address will end in the repository name.
 - Before you upload anything, list every file that will become public. Point out any passwords, keys, personal data or unpublished results, and wait for my answer.
 - Add a README that says what this is, who made it and how it may be used.
+- Give every page its own clear title and one-sentence description, so people can find it in a search.
 - When it is live, open the address and check that every page, image and data file loads.
 ```
 

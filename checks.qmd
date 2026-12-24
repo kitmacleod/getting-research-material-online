@@ -1,5 +1,6 @@
 ---
 title: "Check it before you publish"
+pagetitle: "Check a website before you publish it"
 description: "You do not need to read the code. You do need to check what it shows, what it gives away and how it behaves."
 ---
 

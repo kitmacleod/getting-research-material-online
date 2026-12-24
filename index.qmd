@@ -1,9 +1,10 @@
 ---
-title: "Put your text and data online"
+title: "Helping get your words and data online"
 description: "For researchers who are not web developers. An AI assistant can write the code. You need to know what to ask for, what to check and where to put it."
+canonical-url: https://kitmacleod.github.io/getting-research-material-online/
 ---
 
-## What are you making?
+## What are you trying to do?
 
 ```{=html}
 <ol class="choose">
@@ -44,4 +45,5 @@ Then follow the same four steps: [make it with AI](ai.qmd), [check it](checks.qm
 - [Steps for putting a page on GitHub](publish.qmd#publish-from-your-browser)
 - [Comparing Quarto, Jekyll and Astro](simple.qmd#choose-a-tool)
 - [Working with a large dataset](interactive.qmd#large-data)
+- [Helping people find your site](publish.qmd#help-people-find-it)
 - [What to do if you outgrow GitHub Pages](app.qmd#outgrowing-github-pages)

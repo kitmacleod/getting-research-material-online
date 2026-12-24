@@ -1,6 +1,8 @@
 ---
 title: "3. An app with a server"
+pagetitle: "When a research app needs a server"
 description: "For pages that need a program running behind them, and for sites that have outgrown GitHub Pages."
+description-meta: "How to tell if you need a server for logins, private data or saved input, where to run it, and what to do if you outgrow GitHub Pages."
 aliases: [server.html]
 ---
 

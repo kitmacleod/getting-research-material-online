@@ -1,6 +1,8 @@
 ---
 title: "2. An interactive page"
+pagetitle: "Share data on an interactive web page"
 description: "People can filter, zoom, search or change settings. The data has to be public."
+description-meta: "How to let people filter, map and explore research data in their browser, with no server. Covers small files, Python and R, and large datasets."
 aliases: [datasets.html]
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: "Count visits"
+pagetitle: "Count website visits with GoatCounter"
 description: "Count visits and see where they come from, without collecting personal details."
 ---
 

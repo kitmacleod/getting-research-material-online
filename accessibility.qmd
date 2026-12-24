@@ -1,5 +1,6 @@
 ---
 title: "Make it work for everyone"
+pagetitle: "Make a research website accessible"
 description: "Some people use a screen reader, a keyboard instead of a mouse, or very large text. An accessible page works for all of them."
 ---
 

@@ -1,6 +1,8 @@
 ---
 title: "1. A simple website"
+pagetitle: "Make a simple research website for free"
 description: "Pages that people read: text, images, tables and charts."
+description-meta: "How to make a free website for text, images, tables and charts. Compares Quarto, Jekyll and Astro for researchers who are not web developers."
 aliases: [builders.html]
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: "Publish it on GitHub Pages"
+pagetitle: "How to publish a website on GitHub Pages"
 description: "Turn a folder of files into a public web address. You can do it all in your browser."
 aliases: [website.html]
 ---
@@ -34,6 +35,19 @@ A [Quarto site](simple.qmd#start-a-quarto-site) has its own publishing command.
 - Open the link on a phone, and in a private window where you are not signed in.
 - [Add a visitor count](visitors.qmd) before you tell people. It cannot count earlier visits.
 - Paste the link into a message to yourself and look at the preview. If there is no title or picture, ask your assistant to add "Open Graph" information to the page.
+
+## Help people find it
+
+Links matter most. Search engines [find most new sites through links from other pages](https://developers.google.com/search/docs/fundamentals/seo-starter-guide), so link to yours from your staff profile, project page and related sites. It can take weeks to appear.
+
+Then do these four things:
+
+1. **Give each page its own clear title and one-sentence description.** Use the words your readers would search for. These often appear in search results.
+2. **Put the main points in text.** Search engines may miss what is only in an image, or only appears after someone uses a control.
+3. **In Quarto, add two settings.** Set `site-url` to your web address, which also makes a list of your pages, called a sitemap. Set `canonical-url: true`, which gives each page one official address.
+4. **Tell Google about it, if search matters to you.** Add your site to [Search Console](https://search.google.com/search-console/about), which is free, and give it the address of your sitemap. It also shows what people searched for.
+
+You can skip keyword tags, because [Google ignores them](https://developers.google.com/search/docs/fundamentals/seo-starter-guide). You can also skip `robots.txt`. It [only works at the root of a web address](https://developers.google.com/search/docs/crawling-indexing/robots/create-robots-txt), and most GitHub Pages sites sit in a folder below that.
 
 ## If it does not work
 

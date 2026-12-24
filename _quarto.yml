@@ -16,7 +16,7 @@ website:
   repo-url: https://github.com/kitmacleod/getting-research-material-online
   favicon: assets/favicon.svg
   image: assets/preview.png
-  image-alt: "Put your text and data online. A guide for researchers who are not web developers."
+  image-alt: "Helping get your words and data online. A guide for researchers who are not web developers."
   open-graph: true
   twitter-card: true
   page-navigation: true
@@ -27,7 +27,7 @@ website:
     contents:
       - href: index.qmd
         text: Start here
-      - section: "What are you making?"
+      - section: "What are you trying to do?"
         contents:
           - href: simple.qmd
             text: "1. A simple website"
@@ -56,6 +56,7 @@ website:
 format:
   html:
     lang: en-GB
+    canonical-url: true
     respect-user-color-scheme: true
     theme:
       light: [assets/light.scss, assets/site.scss]
