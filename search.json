@@ -1,0 +1,439 @@
+[
+  {
+    "objectID": "words.html",
+    "href": "words.html",
+    "title": "Words explained",
+    "section": "",
+    "text": "Coding agent\n\nAn AI assistant that can create and change files and run commands, not only chat.\n\nCommit\n\nTo save a version of your files in a repository, with a note about what changed.\n\nCORS\n\nA setting that decides whether a page on one website may read data from another.\n\nDOI\n\nA permanent link for a paper, dataset or piece of code, used in citations.\n\nGitHub\n\nA website that stores projects and every saved version of them.\n\nGitHub Actions\n\nA GitHub feature that runs jobs for you, such as rebuilding a site when you change a page.\n\nGitHub Pages\n\nA GitHub feature that shows the files in a repository as a website.\n\nHosting\n\nKeeping your files or program on a computer that others can reach over the internet.\n\nHTML\n\nThe type of file that web pages are made from.\n\nMarkdown\n\nA way of writing headings, lists and links in plain text.\n\nObject storage\n\nOnline storage made for large files, such as Cloudflare R2 or Amazon S3.\n\nRepository\n\nA project folder on GitHub, with its history. Libraries also use this word for a research archive.\n\nServer\n\nA computer that runs a program for your visitors. A website made only of files does not need you to run one.\n\nStatic site\n\nA website made only of files. It can still be interactive, because the visitor’s browser does the work.\n\nWebAssembly (Wasm)\n\nA technology that lets a browser run code written in languages such as Python and R.\n\nZarr and Parquet\n\nFile types that let a page read part of a large dataset without downloading it all. Zarr suits grids, and Parquet suits tables.",
+    "crumbs": [
+      "Help with the details",
+      "Words explained"
+    ]
+  },
+  {
+    "objectID": "visitors.html",
+    "href": "visitors.html",
+    "title": "See who is using it",
+    "section": "",
+    "text": "Start with GoatCounter. It is free for reasonable public use, simple to read, and uses no cookies. GitHub Pages does not show you visitor numbers itself.",
+    "crumbs": [
+      "Help with the details",
+      "See who is using it"
+    ]
+  },
+  {
+    "objectID": "visitors.html#add-goatcounter",
+    "href": "visitors.html#add-goatcounter",
+    "title": "See who is using it",
+    "section": "Add GoatCounter",
+    "text": "Add GoatCounter\n\nSign up at goatcounter.com and choose a code. Your figures will be at https://CODE.goatcounter.com.\nAdd this line to every page, just before &lt;/body&gt;, with your own code in it:\n\n&lt;script data-goatcounter=\"https://CODE.goatcounter.com/count\" async src=\"https://gc.zgo.at/count.js\"&gt;&lt;/script&gt;\n\nOpen your site, then look for the visit in GoatCounter.\n\nWith a site builder, you add the line once and it appears on every page. In Quarto, use include-after-body.\nTo count clicks on a download link, add data-goatcounter-click to it. To leave out your own visits, open your site once with #toggle-goatcounter at the end of the address.",
+    "crumbs": [
+      "Help with the details",
+      "See who is using it"
+    ]
+  },
+  {
+    "objectID": "visitors.html#other-options",
+    "href": "visitors.html#other-options",
+    "title": "See who is using it",
+    "section": "Other options",
+    "text": "Other options\n\n\n\nService\nCost\nChoose it when\n\n\n\n\nGoatCounter\nFree for reasonable public use\nYou want simple counts\n\n\nCloudflare Web Analytics\nFree\nYou already use Cloudflare, or want to know how fast your pages load. Shows the last six months.\n\n\nUmami\nFree plan, keeps six months\nYou want to follow actions as well as visits, or run it on your own server\n\n\nPlausible\nPaid, after a 30-day trial\nA team needs a shared dashboard\n\n\nGoogle Analytics\nFree\nYour organisation requires it. It collects more, so you will need to deal with consent.",
+    "crumbs": [
+      "Help with the details",
+      "See who is using it"
+    ]
+  },
+  {
+    "objectID": "visitors.html#what-the-numbers-can-and-cannot-tell-you",
+    "href": "visitors.html#what-the-numbers-can-and-cannot-tell-you",
+    "title": "See who is using it",
+    "section": "What the numbers can and cannot tell you",
+    "text": "What the numbers can and cannot tell you\nThey show how many visits you had, roughly which countries they came from and which sites sent them. They do not tell you who visited. Ad blockers also hide some people, so treat the numbers as a minimum.\nTo find out who uses your work and why:\n\nput a contact address or a short feedback form on the page\nask people to cite the DOI, which can be tracked in papers\nlook at views and downloads on the archive’s own page",
+    "crumbs": [
+      "Help with the details",
+      "See who is using it"
+    ]
+  },
+  {
+    "objectID": "visitors.html#privacy",
+    "href": "visitors.html#privacy",
+    "title": "See who is using it",
+    "section": "Privacy",
+    "text": "Privacy\nGoatCounter says that you probably do not need a consent notice, but it is not giving legal advice, and rules differ between countries. Check your organisation’s policy, and say on your site that you count visits.",
+    "crumbs": [
+      "Help with the details",
+      "See who is using it"
+    ]
+  },
+  {
+    "objectID": "private.html",
+    "href": "private.html",
+    "title": "1. Share it privately",
+    "section": "",
+    "text": "Start with the shared folder you already have, such as OneDrive, SharePoint or Google Drive. It already knows who your colleagues are, and you can remove access later.",
+    "crumbs": [
+      "The four routes",
+      "1. Share it privately"
+    ]
+  },
+  {
+    "objectID": "private.html#your-team",
+    "href": "private.html#your-team",
+    "title": "1. Share it privately",
+    "section": "Your team",
+    "text": "Your team\n\nPut the files in one folder with a clear name.\nAdd a short note called README that says what is there, who made it, the date, and anything people should not do with it.\nShare it with named people, not “anyone with the link”.\nSend a link to the folder, not copies of the files, so that everyone sees the latest version.\n\nIf you are sharing code, a private GitHub repository may suit you better. Free accounts can invite any number of people.",
+    "crumbs": [
+      "The four routes",
+      "1. Share it privately"
+    ]
+  },
+  {
+    "objectID": "private.html#a-web-page",
+    "href": "private.html#a-web-page",
+    "title": "1. Share it privately",
+    "section": "A web page",
+    "text": "A web page\nAI tools often produce one .html file. People can download it and open it in their browser, with no website needed.\nTest it with one colleague first. Some shared folders show the code or download the file when someone clicks it. The page may also need other files beside it, or an internet connection.\nIf people struggle to open it, save it as a PDF, unless the interactive parts matter.",
+    "crumbs": [
+      "The four routes",
+      "1. Share it privately"
+    ]
+  },
+  {
+    "objectID": "private.html#your-whole-organisation",
+    "href": "private.html#your-whole-organisation",
+    "title": "1. Share it privately",
+    "section": "Your whole organisation",
+    "text": "Your whole organisation\n\nSomething to read: ask about your intranet or team site.\nA web page or app: ask IT whether they can host it behind your normal sign-in.\nIf your organisation has GitHub Enterprise Cloud: you can limit a GitHub Pages site to people with access to the repository.\nIf you may use an outside company: Cloudflare can ask visitors to sign in before they see a site.",
+    "crumbs": [
+      "The four routes",
+      "1. Share it privately"
+    ]
+  },
+  {
+    "objectID": "private.html#what-does-not-count-as-private",
+    "href": "private.html#what-does-not-count-as-private",
+    "title": "1. Share it privately",
+    "section": "What does not count as private",
+    "text": "What does not count as private\n\nA public web address that you have not told anyone about. Others can still find it or pass it on.\nA GitHub Pages site made from a private repository. On ordinary plans, the site is still public.\nA password box written into the page itself. The content has already been sent to the visitor’s browser.",
+    "crumbs": [
+      "The four routes",
+      "1. Share it privately"
+    ]
+  },
+  {
+    "objectID": "datasets.html",
+    "href": "datasets.html",
+    "title": "Interactive pages and data",
+    "section": "",
+    "text": "Exploring a large dataset is a different job from adding a slider to a chart. Both can work on a free website. With large data, most of the effort goes into where you store it and how you divide it up.",
+    "crumbs": [
+      "Help with the details",
+      "Interactive pages and data"
+    ]
+  },
+  {
+    "objectID": "datasets.html#which-one-is-yours",
+    "href": "datasets.html#which-one-is-yours",
+    "title": "Interactive pages and data",
+    "section": "Which one is yours?",
+    "text": "Which one is yours?\n\n\n\nWhat people will do\nHow it works\nEffort\n\n\n\n\nFilter, zoom or hover over a few megabytes of data\nThe page downloads all the data at the start\nLow. Put the data file beside the page on GitHub Pages.\n\n\nChange the code or rerun a notebook\nThe browser runs Python or R itself\nMedium. Try marimo or Shinylive.\n\n\nExplore a dataset too big to download\nThe page fetches only the part on screen\nHigh. Prepare the data first. See below.\n\n\n\nRunning Python in a browser is possible because of WebAssembly (Wasm). It has limits: a slow first load, about 2 GB of memory, and some packages that do not work.",
+    "crumbs": [
+      "Help with the details",
+      "Interactive pages and data"
+    ]
+  },
+  {
+    "objectID": "datasets.html#large-data",
+    "href": "datasets.html#large-data",
+    "title": "Interactive pages and data",
+    "section": "Large data",
+    "text": "Large data\n\n\n\nYour data\nSave it as\nRead it with\n\n\n\n\nGrids, such as climate, satellite or microscope images\nZarr\nzarrita.js\n\n\nTables with many rows\nParquet\nDuckDB-Wasm\n\n\n\nA dataset under 1 GB can sit on GitHub Pages beside your page. Put anything bigger in online storage made for files, such as Cloudflare R2, which has 10 GB free and does not charge for downloads.\nAsk whoever sets it up, person or AI, to show you that:\n\nyour page is allowed to read the storage. The setting is called CORS.\nthe browser can fetch part of a file. These are called range requests. Cloudflare Workers does not offer them for ordinary site files, so keep large data in R2.\nthe data is divided to match how people will look at it. A map for one day and a graph for one place need different arrangements.\n\n\nWorking with maps or gridded data? Getting geospatial data into an app covers this step by step, with a working example.",
+    "crumbs": [
+      "Help with the details",
+      "Interactive pages and data"
+    ]
+  },
+  {
+    "objectID": "builders.html",
+    "href": "builders.html",
+    "title": "Choosing a site builder",
+    "section": "",
+    "text": "One page? You do not need one. Several pages? Start with Quarto. It was made for research, and it can include your code, charts and references.",
+    "crumbs": [
+      "Help with the details",
+      "Choosing a site builder"
+    ]
+  },
+  {
+    "objectID": "builders.html#the-options",
+    "href": "builders.html#the-options",
+    "title": "Choosing a site builder",
+    "section": "The options",
+    "text": "The options\n\n\n\nOption\nChoose it for\nPluses\nMinuses\n\n\n\n\nPlain HTML\nOne page or a small tool\nNothing to install. AI assistants write it well.\nHard to keep many pages matching\n\n\nQuarto\nReports, notebooks, guides, books and slides\nRuns Python, R and Julia. Handles references. Publishes with one command.\nYou install it. An unusual design takes more work.\n\n\nJekyll\nA simple blog or a few text pages\nBuilt into GitHub Pages, so there is nothing to install\nOnly some plugins work. It does not run notebooks.\n\n\nAstro\nA project site with its own design, or many interactive parts\nFull control of the design. Pages stay light.\nYou need Node.js and some web development, or an AI assistant that has both\n\n\n\nIf your group already uses another tool, such as Hugo or MkDocs, that will work too. GitHub Pages can publish the files that any of them produce.",
+    "crumbs": [
+      "Help with the details",
+      "Choosing a site builder"
+    ]
+  },
+  {
+    "objectID": "builders.html#publish-a-quarto-site",
+    "href": "builders.html#publish-a-quarto-site",
+    "title": "Choosing a site builder",
+    "section": "Publish a Quarto site",
+    "text": "Publish a Quarto site\n\nInstall Quarto.\nAsk your AI assistant to turn your documents or notebooks into a Quarto website, or run quarto create project website my-site.\nRun quarto preview to see it on your computer.\nPut the folder in a public GitHub repository, then run quarto publish gh-pages.\n\nAfter that, GitHub can rebuild the site each time you change a page. This uses a feature called GitHub Actions, and an AI assistant can set it up for you.\nThis guide is a Quarto site. You can look at its files and copy the setup.",
+    "crumbs": [
+      "Help with the details",
+      "Choosing a site builder"
+    ]
+  },
+  {
+    "objectID": "archive.html",
+    "href": "archive.html",
+    "title": "2. Archive it, get a DOI",
+    "section": "",
+    "text": "Use a research archive, not a website, as the permanent home. It gives your work a DOI, a permanent link that people can cite. Websites move and disappear.",
+    "crumbs": [
+      "The four routes",
+      "2. Archive it, get a DOI"
+    ]
+  },
+  {
+    "objectID": "archive.html#where-to-put-it",
+    "href": "archive.html#where-to-put-it",
+    "title": "2. Archive it, get a DOI",
+    "section": "Where to put it",
+    "text": "Where to put it\n\n\n\nArchive\nGood for\n\n\n\n\nYour institution’s own archive\nPapers, theses and data that your institution or funder expects you to deposit. Ask your library.\n\n\nAn archive for your field\nData that people in your field already look for in one place\n\n\nZenodo\nAlmost anything else: data, reports, slides, posters and code. Free, and up to 50 GB and 100 files for each record.\n\n\n\nIf you are not sure, ask your library first. On Zenodo, you cannot change the files after you publish, only add a new version, so check them carefully.",
+    "crumbs": [
+      "The four routes",
+      "2. Archive it, get a DOI"
+    ]
+  },
+  {
+    "objectID": "archive.html#papers",
+    "href": "archive.html#papers",
+    "title": "2. Archive it, get a DOI",
+    "section": "Papers",
+    "text": "Papers\nCheck which version you may share. Many publishers let you share your accepted manuscript but not their finished PDF. Your library can tell you, or look up the journal in Jisc’s open policy finder.\nIf the paper is not published yet, ask your co-authors before posting a preprint.",
+    "crumbs": [
+      "The four routes",
+      "2. Archive it, get a DOI"
+    ]
+  },
+  {
+    "objectID": "archive.html#data",
+    "href": "archive.html#data",
+    "title": "2. Archive it, get a DOI",
+    "section": "Data",
+    "text": "Data\nInclude:\n\na README that explains each file and column, with units\nhow the data was collected and processed, and any known problems\na licence, so that people know what they may do with it\ncommon file types, such as CSV, rather than ones that need particular software",
+    "crumbs": [
+      "The four routes",
+      "2. Archive it, get a DOI"
+    ]
+  },
+  {
+    "objectID": "archive.html#code",
+    "href": "archive.html#code",
+    "title": "2. Archive it, get a DOI",
+    "section": "Code",
+    "text": "Code\nZenodo can archive a public GitHub repository. Connect the two once, and each new release on GitHub gets its own DOI.",
+    "crumbs": [
+      "The four routes",
+      "2. Archive it, get a DOI"
+    ]
+  },
+  {
+    "objectID": "archive.html#sharing-before-you-publish",
+    "href": "archive.html#sharing-before-you-publish",
+    "title": "2. Archive it, get a DOI",
+    "section": "Sharing before you publish",
+    "text": "Sharing before you publish\nZenodo can also hold restricted files. You can give a reviewer or partner a secret link to them. Check first that your data is allowed to be stored there.",
+    "crumbs": [
+      "The four routes",
+      "2. Archive it, get a DOI"
+    ]
+  },
+  {
+    "objectID": "archive.html#next",
+    "href": "archive.html#next",
+    "title": "2. Archive it, get a DOI",
+    "section": "Next",
+    "text": "Next\nWant people to understand the work without downloading it? Make a free website that explains it and links to the DOI.",
+    "crumbs": [
+      "The four routes",
+      "2. Archive it, get a DOI"
+    ]
+  },
+  {
+    "objectID": "checks.html",
+    "href": "checks.html",
+    "title": "Before you share",
+    "section": "",
+    "text": "You are allowed to share it. Check with co-authors, data owners, your funder and any agreement you signed.\nThere is nothing private in it. Look for names, email addresses, exact locations, comments, hidden spreadsheet sheets and file paths.\nYou have checked the content yourself. AI can invent numbers, references and quotations that look right.\nIt says what it is. Include who made it, the date, where the data came from and what it should not be used for.\nSomeone else has opened it. Ask a colleague to use the link while you watch.",
+    "crumbs": [
+      "Help with the details",
+      "Before you share"
+    ]
+  },
+  {
+    "objectID": "checks.html#every-time",
+    "href": "checks.html#every-time",
+    "title": "Before you share",
+    "section": "",
+    "text": "You are allowed to share it. Check with co-authors, data owners, your funder and any agreement you signed.\nThere is nothing private in it. Look for names, email addresses, exact locations, comments, hidden spreadsheet sheets and file paths.\nYou have checked the content yourself. AI can invent numbers, references and quotations that look right.\nIt says what it is. Include who made it, the date, where the data came from and what it should not be used for.\nSomeone else has opened it. Ask a colleague to use the link while you watch.",
+    "crumbs": [
+      "Help with the details",
+      "Before you share"
+    ]
+  },
+  {
+    "objectID": "checks.html#if-it-will-be-public",
+    "href": "checks.html#if-it-will-be-public",
+    "title": "Before you share",
+    "section": "If it will be public",
+    "text": "If it will be public\n\nThere are no passwords or keys in the files. Visitors can read all the code behind a web page.\nThe history is clean too. On GitHub, deleting a file does not remove it from earlier versions.\nIt has a licence. Without one, people do not know whether they may reuse it. Choose a License helps with code, and Creative Commons with text and data.\nPeople can read it. Check it on a phone, with a keyboard only, and that images have text descriptions.\nThere is a way to contact you, so that people can report mistakes.\n\n\nIf you publish a password or key by mistake, cancel it straight away with whoever issued it. Deleting the file is not enough. If it was personal data, tell your data protection team.\n\nMaking the tool itself? Building with AI covers how to check that it gives the right answers.",
+    "crumbs": [
+      "Help with the details",
+      "Before you share"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Getting your research material online",
+    "section": "",
+    "text": "Is it only for people you choose?Your team, or others in your organisation\n    If yes\n    1. Share it privatelyUse a shared folder you already have\n  \n  If no, anyone can see it\n  \n    Is it a finished paper or dataset?Something people will download, use or cite\n    If yes\n    2. Archive it, get a DOIUpload the files to a research archive\n  \n  If no, or you want a web page as well\n  \n    Will it work without logins?True of most reports, charts and maps\n    If yes\n    3. Make a free websitePut your files on GitHub Pages and send a link\n  \n  If no\n  \n    4. Run an appA program has to keep running somewhere\nWhichever you choose, spend five minutes on Before you share.",
+    "crumbs": [
+      "Find your route"
+    ]
+  },
+  {
+    "objectID": "index.html#look-up-what-you-have",
+    "href": "index.html#look-up-what-you-have",
+    "title": "Getting your research material online",
+    "section": "Look up what you have",
+    "text": "Look up what you have\n\n\n\nWhat you have\nFor your team or organisation\nFor anyone\n\n\n\n\nA paper or report\nShared folder\nArchive it, and add a web page if you want a readable summary\n\n\nA dataset\nShared folder, with a note explaining it\nArchive it. To let people explore it, see Interactive pages and data\n\n\nA web page or chart made with AI\nSend the file\nFree website\n\n\nA notebook or several pages\nSend it as a web page or PDF\nFree website, built with Quarto\n\n\nAn app with logins, private data or saved input\nRun an app\nRun an app\n\n\n\nYou can combine routes. A common pattern is to archive the paper and data for the long term, and make a small website that explains them and links to both.",
+    "crumbs": [
+      "Find your route"
+    ]
+  },
+  {
+    "objectID": "index.html#already-have-a-website",
+    "href": "index.html#already-have-a-website",
+    "title": "Getting your research material online",
+    "section": "Already have a website?",
+    "text": "Already have a website?\n\nSee who is using it\nCheck whether you have outgrown GitHub Pages\nMove from one page to several",
+    "crumbs": [
+      "Find your route"
+    ]
+  },
+  {
+    "objectID": "server.html",
+    "href": "server.html",
+    "title": "4. Run an app",
+    "section": "",
+    "text": "Check that you really need this. A program that keeps running needs someone to look after it, and often costs money. Many interactive pages work as a free website.",
+    "crumbs": [
+      "The four routes",
+      "4. Run an app"
+    ]
+  },
+  {
+    "objectID": "server.html#do-you-need-one",
+    "href": "server.html#do-you-need-one",
+    "title": "4. Run an app",
+    "section": "Do you need one?",
+    "text": "Do you need one?\nYou do if your page has to:\n\ncheck who someone is, or show different people different things\nkeep data private\nuse a secret key, for example to call a paid AI service\nsave what people type or upload\ndo calculations that are too big for the visitor’s own computer\n\nFilters, sliders, maps and charts do not need one. The visitor’s browser can do that work.",
+    "crumbs": [
+      "The four routes",
+      "4. Run an app"
+    ]
+  },
+  {
+    "objectID": "server.html#where-to-run-it",
+    "href": "server.html#where-to-run-it",
+    "title": "4. Run an app",
+    "section": "Where to run it",
+    "text": "Where to run it\n\n\n\nWhat you need\nWhere to start\n\n\n\n\nPrivate or sensitive data\nYour organisation’s own hosting. Talk to IT before you build.\n\n\nSign-in on an otherwise simple site\nCloudflare Workers with Access\n\n\nA form, a hidden key or a small database\nCloudflare Workers, with some code that runs on the server\n\n\nA Python or R app\nThis comparison of hosts. It was written for geospatial apps, but applies to others.\n\n\n\nBefore you share it, decide who will fix it, who pays, and when you will review or close it.",
+    "crumbs": [
+      "The four routes",
+      "4. Run an app"
+    ]
+  },
+  {
+    "objectID": "server.html#outgrowing-github-pages",
+    "href": "server.html#outgrowing-github-pages",
+    "title": "4. Run an app",
+    "section": "Outgrowing GitHub Pages",
+    "text": "Outgrowing GitHub Pages\nYou may never need to move. These are the usual reasons:\n\n\n\nLimit on GitHub Pages\nWhat to do\n\n\n\n\n1 GB for the whole site, and 100 MB for one file\nKeep the site there and move the data to separate storage\n\n\nAbout 100 GB of downloads a month\nMove the site to Cloudflare Workers, where requests for files are free and unlimited\n\n\nNo sign-in, forms or saved data\nCloudflare Workers, or your organisation’s hosting\n\n\nNo control over HTTP headers, which some advanced browser tools need\nCloudflare Workers\n\n\nNot for online businesses or payments\nA commercial host\n\n\n\n\nCloudflare Pages or Cloudflare Workers?\nCloudflare Pages still works, and many guides recommend it. For new sites, Cloudflare now recommends Workers. It can publish straight from your GitHub repository, so moving a simple site is usually a small job. The free plan allows 20,000 files, up to 25 MB each.\nYour web address will change unless you use your own domain name. If you expect to move, set one up before you share the site widely.",
+    "crumbs": [
+      "The four routes",
+      "4. Run an app"
+    ]
+  },
+  {
+    "objectID": "website.html",
+    "href": "website.html",
+    "title": "3. Make a free website",
+    "section": "",
+    "text": "GitHub Pages is a good first choice. It is free, needs nothing installed, and keeps your files and their history together. Everything on it is public.\nGitHub keeps your files in a repository, which is a project folder with a history. GitHub Pages shows that folder as a website.",
+    "crumbs": [
+      "The four routes",
+      "3. Make a free website"
+    ]
+  },
+  {
+    "objectID": "website.html#do-it-in-your-browser",
+    "href": "website.html#do-it-in-your-browser",
+    "title": "3. Make a free website",
+    "section": "Do it in your browser",
+    "text": "Do it in your browser\nYou need a page saved as an .html file. If you have a document or notebook, turn it into one with Quarto or ask an AI assistant to.\n\nRename your main page index.html. Do the checks now, before anything is public.\nCreate an account at github.com. Your username will be part of the web address.\nCreate a new repository. Give it a short, descriptive name and make it Public.\nChoose Add file, then Upload files. Drag in your page with any images and data it uses, up to 25 MB each. Choose Commit changes to save them.\nOpen Settings, then Pages. Under Source, pick Deploy from a branch. Choose main and / (root), then Save.\nWait up to 10 minutes, then open https://USERNAME.github.io/REPOSITORY/, using your own names.\n\nTo change the site, upload a new version of the file. The site updates itself.",
+    "crumbs": [
+      "The four routes",
+      "3. Make a free website"
+    ]
+  },
+  {
+    "objectID": "website.html#or-ask-a-coding-agent",
+    "href": "website.html#or-ask-a-coding-agent",
+    "title": "3. Make a free website",
+    "section": "Or ask a coding agent",
+    "text": "Or ask a coding agent\nAn agent that can use your GitHub account can do all of this. Copy this and change it to suit:\nPublish this folder as a public website on GitHub Pages.\n\n- Keep it to files only, with no server.\n- Use relative links, because the address will end in the repository name.\n- Before you upload anything, list every file that will become public. Point out any passwords, keys, personal data or unpublished results, and wait for my answer.\n- Add a README that says what this is, who made it and how it may be used.\n- When it is live, open the address and check that every page, image and data file loads.",
+    "crumbs": [
+      "The four routes",
+      "3. Make a free website"
+    ]
+  },
+  {
+    "objectID": "website.html#share-it",
+    "href": "website.html#share-it",
+    "title": "3. Make a free website",
+    "section": "Share it",
+    "text": "Share it\n\nOpen the link on a phone, and in a private window where you are not signed in.\nGive the page a clear title and one sentence that says who it is for.\nPut the link where people will look: your paper, profile, email signature and project page.\nAdd a visitor count before you announce it. It cannot count earlier visits.",
+    "crumbs": [
+      "The four routes",
+      "3. Make a free website"
+    ]
+  },
+  {
+    "objectID": "website.html#if-it-does-not-work",
+    "href": "website.html#if-it-does-not-work",
+    "title": "3. Make a free website",
+    "section": "If it does not work",
+    "text": "If it does not work\n\n\n\nWhat you see\nTry this\n\n\n\n\n“404 – not found”\nWait 10 minutes. Then check that the page is called index.html and is not inside another folder.\n\n\nThe page loads, but images or data are missing\nUpload the missing files. Check that names match exactly, including capital letters.\n\n\nSome folders are missing\nAdd an empty file called .nojekyll. Without it, GitHub skips names that start with _ or ..\n\n\nIt worked on your computer but not online\nAsk your AI assistant to look for links to files on your own computer.",
+    "crumbs": [
+      "The four routes",
+      "3. Make a free website"
+    ]
+  },
+  {
+    "objectID": "website.html#if-you-do-not-want-to-use-github",
+    "href": "website.html#if-you-do-not-want-to-use-github",
+    "title": "3. Make a free website",
+    "section": "If you do not want to use GitHub",
+    "text": "If you do not want to use GitHub\nNetlify Drop lets you drag a folder onto a web page to put it online. It is quicker to start, but has a smaller free allowance. A related guide compares the free hosts.",
+    "crumbs": [
+      "The four routes",
+      "3. Make a free website"
+    ]
+  }
+]
