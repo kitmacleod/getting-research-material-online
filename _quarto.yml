@@ -53,7 +53,7 @@ website:
         text: Words explained
   page-footer:
     left: "Prices and limits checked in December 2026. [Accessibility](accessibility.qmd#accessibility-of-this-guide). Visits are counted with [GoatCounter](https://www.goatcounter.com/help/privacy), without cookies."
-    right: "[Suggest a change](https://github.com/kitmacleod/getting-research-material-online/issues)"
+    right: "[Suggest a change](https://github.com/kitmacleod/getting-research-material-online/issues) · [Code on GitHub](https://github.com/kitmacleod/getting-research-material-online)"
 
 format:
   html:
